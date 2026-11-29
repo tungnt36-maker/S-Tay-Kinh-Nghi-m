@@ -119,10 +119,12 @@ footer{color:var(--mute);font-size:13px}
 #tocBtn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tipc q{font-style:italic;color:var(--ink,#222);background:rgba(255,200,0,.13);padding:0 3px;border-radius:3px}.tipc q:before{content:"“"}.tipc q:after{content:"”"}.tipc p.core{font-weight:500}
 </style>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Sổ tay mẹo"><meta name="theme-color" content="#c8102e">
+<style>#offbox{margin:12px 0 4px;display:none;flex-wrap:wrap;gap:8px;align-items:center}#offbtn{border:0;border-radius:999px;background:#fff;color:#c8102e;font:inherit;font-weight:800;padding:10px 16px;cursor:pointer}#offbtn:disabled{opacity:.8;cursor:default}#offmsg{color:#fff;font-size:15px}</style>
 </head>
 <body>
 <header class="top"><div class="band">
-<h1>Sổ tay mẹo vặt</h1>
+<h1>Sổ tay mẹo vặt</h1><div id="offbox"><button id="offbtn" type="button">📥 Lưu để xem offline</button><span id="offmsg"></span></div>
 <p class="sub">Hơn 3.200 mẹo: bản chất vấn đề, cách xử lý từng bước, lý do và nguồn: ăn uống, sức khoẻ, con người, tiền và kinh doanh, công nghệ. Gặp chuyện gì, tra là có hướng xử lý; cần thêm thì hỏi Gemini.</p>
 <div class="hero">
  <div class="cal" id="cal">
@@ -330,5 +332,12 @@ drawChips();drawGrid();route();
 #toTop span{font-size:9px;font-weight:700;margin-top:2px}
 #toTop.on{opacity:.92;pointer-events:auto;transform:none}</style>
 <script>(()=>{const b=document.getElementById("toTop");const f=()=>b.classList.toggle("on",(window.scrollY||document.documentElement.scrollTop)>600);addEventListener("scroll",f,{passive:true});f();b.addEventListener("click",()=>{try{window.scrollTo({top:0,behavior:"smooth"})}catch(e){window.scrollTo(0,0)}})})();</script>
+<script>(function(){var box=document.getElementById("offbox"),b=document.getElementById("offbtn"),m=document.getElementById("offmsg"),C="sotay-meo-page";
+if(!("serviceWorker" in navigator)||!window.caches||!/^https?:$/.test(location.protocol))return;
+navigator.serviceWorker.register("sw.js").then(function(){box.style.display="flex";chk()}).catch(function(){});
+function ok(){b.textContent="✅ Đã lưu offline";b.disabled=false;m.textContent="Mất mạng vẫn mở được – bấm lại để cập nhật bản mới"}
+function chk(){caches.open(C).then(function(c){return c.match("./")}).then(function(h){if(h)ok()}).catch(function(){})}
+b.onclick=function(){b.disabled=true;m.textContent="Đang lưu…";caches.open(C).then(function(c){return fetch("./",{cache:"reload"}).then(function(r){if(!r.ok)throw 0;return c.put("./",r)}).then(function(){return Promise.all(["manifest.json","icon-192.png","icon-512.png"].map(function(u){return fetch(u).then(function(r){if(r.ok)return c.put(u,r)}).catch(function(){})}))})}).then(ok).catch(function(){b.disabled=false;b.textContent="📥 Lưu để xem offline";m.textContent="Chưa lưu được, kiểm tra mạng rồi thử lại"})};
+})();</script>
 </body>
 </html>
