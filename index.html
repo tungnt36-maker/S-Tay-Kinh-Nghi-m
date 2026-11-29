@@ -158,6 +158,12 @@ footer{color:var(--mute);font-size:13px}
 </div>
 </div></header>
 
+<button id="fabToc" type="button" onclick="document.getElementById('tocBtn').click()">☰ Mục lục</button>
+<style>#fabToc{position:fixed;left:14px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:48;background:#1b1412;color:#fff;border:0;border-radius:999px;padding:12px 16px;font:inherit;font-weight:800;font-size:15px;box-shadow:0 4px 14px #0004;cursor:pointer;display:none}</style>
+<script>(function(){function u(){var f=document.getElementById('fabToc'),r=document.getElementById('rFloat'),m=document.querySelector('main.band.layout'),rv=document.getElementById('readView');if(!f||!m)return;var top=m.getBoundingClientRect().top>60;var reading=rv&&!rv.hidden;
+f.style.display=top?'':'none';if(r)r.style.display=(reading&&!top)?'flex':'none'}
+addEventListener('scroll',u,{passive:true});addEventListener('load',u);addEventListener('hashchange',function(){setTimeout(u,50)});
+setTimeout(function(){u();var rv=document.getElementById('readView');if(rv&&window.MutationObserver)new MutationObserver(function(){setTimeout(u,30)}).observe(rv,{attributes:true,attributeFilter:['hidden']})},300)})()</script>
 <main class="band layout">
  <button class="tocbtn" id="tocBtn" type="button" aria-controls="toc">☰ Mục lục · <span id="tocCur">Tất cả</span></button>
  <div class="shade" id="shade"></div>
