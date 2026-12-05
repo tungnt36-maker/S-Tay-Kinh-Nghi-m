@@ -62,11 +62,12 @@ details.key{font-size:14px}details.key summary{cursor:pointer;min-height:32px}
 .onlyd{display:flex;gap:8px;align-items:center;font-size:15px;margin:-4px 0 14px;cursor:pointer}.onlyd input{width:20px;height:20px}
 @media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}
  .tocbtn{display:flex;align-items:center;gap:6px;position:sticky;top:8px;z-index:5;width:100%;min-height:48px;border-radius:10px;border:0;background:var(--ink);color:var(--bg);font-weight:700;padding:0 16px;margin-bottom:12px;cursor:pointer}
- .toc{position:fixed;z-index:20;top:0;left:0;bottom:0;width:min(86vw,340px);max-height:none;border-radius:0 14px 14px 0;transform:translateX(-105%);transition:transform .25s}
+ .toc{position:fixed;z-index:60;top:0;left:0;bottom:auto;height:100vh;height:100dvh;width:min(86vw,340px);max-height:none;border-radius:0 14px 14px 0;transform:translateX(-105%);transition:transform .25s;will-change:transform;overscroll-behavior:contain}
  .toc.open{transform:none}
  .tochead{display:flex;justify-content:space-between;align-items:center;padding:8px 8px 4px 10px;font-size:18px}
  .tochead button{min-width:44px;min-height:44px;border:0;background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
- .shade.open{display:block;position:fixed;inset:0;background:#0006;z-index:15}}
+ .shade.open{display:block;position:fixed;top:0;left:0;right:0;bottom:auto;height:100vh;height:100dvh;background:#0006;z-index:55}
+ html.tocon,html.tocon body{overflow:hidden}}
 @media(prefers-reduced-motion:reduce){.toc{transition:none}}
 .chip{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;min-height:42px;padding:0 12px;border-radius:8px;border:0;background:transparent;color:var(--ink);cursor:pointer;font-weight:600;text-align:left;font-size:15px}.chip:hover{background:var(--bg)}
 .chip[aria-pressed=true]{background:var(--red);color:#fff}
@@ -211,7 +212,7 @@ const cnt=k=>k==="all"?T.length:k==="fav"?fav.size:T.filter(t=>t[0]===k).length;
 const chipB=(k,n)=>`<button class="chip" type="button" data-k="${k}" aria-pressed="${k===cur}"><span>${esc(n)}</span><small style="opacity:.7">${cnt(k)}</small></button>`;
 function drawChips(){$("chips").innerHTML=chipB("all","Tất cả")+GROUPS.map(([g,ks])=>`<div class="tocg">${esc(g)}</div>`+ks.filter(k=>CATS.some(c=>c[0]===k)).map(k=>chipB(k,catName(k))).join("")).join("")+`<div class="tocg">Của tôi</div>`+chipB("fav","Đã lưu");
  const nm=cur==="all"?"Tất cả":cur==="fav"?"Đã lưu":catName(cur);$("tocCur").textContent=nm;$("curTitle").textContent=cur==="all"?"Tất cả mẹo":nm}
-function tocOpen(o){$("toc").classList.toggle("open",o);$("shade").classList.toggle("open",o)}
+function tocOpen(o){$("toc").classList.toggle("open",o);$("shade").classList.toggle("open",o);document.documentElement.classList.toggle("tocon",o)}
 $("tocBtn").addEventListener("click",()=>tocOpen(true));$("tocClose").addEventListener("click",()=>tocOpen(false));$("shade").addEventListener("click",()=>tocOpen(false));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")tocOpen(false)});
 $("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cur=b.dataset.k;shown=100;store.set("cat",cur);drawChips();drawGrid();tocOpen(false);if(RI>=0){RI=-1;$("readView").hidden=true;$("listView").hidden=false;if(location.hash.startsWith("#meo-"))location.hash="ds"}const y=$("listView").getBoundingClientRect().top+window.scrollY-70;window.scrollTo(0,Math.max(0,y))});
