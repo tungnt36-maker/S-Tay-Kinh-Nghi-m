@@ -214,7 +214,7 @@ function drawChips(){$("chips").innerHTML=chipB("all","Tất cả")+GROUPS.map((
 function tocOpen(o){$("toc").classList.toggle("open",o);$("shade").classList.toggle("open",o)}
 $("tocBtn").addEventListener("click",()=>tocOpen(true));$("tocClose").addEventListener("click",()=>tocOpen(false));$("shade").addEventListener("click",()=>tocOpen(false));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")tocOpen(false)});
-$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cur=b.dataset.k;shown=100;store.set("cat",cur);drawChips();drawGrid();tocOpen(false);if(RI>=0){lastY=0;closeTip()}$("curTitle").scrollIntoView?.({block:"start"})});
+$("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;cur=b.dataset.k;shown=100;store.set("cat",cur);drawChips();drawGrid();tocOpen(false);if(RI>=0){RI=-1;$("readView").hidden=true;$("listView").hidden=false;if(location.hash.startsWith("#meo-"))location.hash="ds"}const y=$("listView").getBoundingClientRect().top+window.scrollY-70;window.scrollTo(0,Math.max(0,y))});
 let onlyD=false;$("onlyD").addEventListener("change",e=>{onlyD=e.target.checked;shown=100;drawGrid()});
 $("qCat").innerHTML=CATS.map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join("");
 /* grid */
