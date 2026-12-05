@@ -33,6 +33,11 @@ Mỗi mẹo đi theo một tình huống cụ thể: **bản chất vấn đề*
 1. Tải file `index.html` về và mở bằng trình duyệt; hoặc
 2. Bật **GitHub Pages** cho repo (Settings → Pages → Deploy from branch → `main` / root) để có link xem trực tiếp.
 
+## Cài lên máy tính Windows
+
+Tải **[bo-cai/SoTayMeoVat.zip](https://tungnt36-maker.github.io/S-Tay-Kinh-Nghi-m/bo-cai/SoTayMeoVat.zip)**, giải nén, bấm đúp `CaiDat.bat`.
+Bộ cài tạo biểu tượng **So tay meo vat** (mở thành cửa sổ riêng, chạy không cần mạng) và **Cap nhat so tay meo vat** (tải bản mới nhất từ GitHub) trên Desktop và menu Start. Gỡ: `GoCaiDat.bat`.
+
 ## Lưu ý
 
 - Nội dung chỉ để **tham khảo**. Các mẹo về sức khoẻ, thuốc, thai sản, pháp luật, thuế không thay thế ý kiến bác sĩ, dược sĩ, luật sư. Liều thuốc luôn theo nhãn và chỉ định của nhân viên y tế.
