@@ -16,6 +16,7 @@ Mỗi mẹo đi theo một tình huống cụ thể: **bản chất vấn đề*
 | Sức khoẻ & cơ thể | Sức khoẻ & phòng bệnh, Thể thao (lộ trình tập theo tuần), Làm đẹp, Mẹ & bé, Sức khoẻ tình dục |
 | Con người & tâm lý | Đắc nhân tâm, Giao tiếp, Đối nhân xử thế, Tâm lý, Tình yêu, Tư duy, Học tập |
 | Tiền & kinh doanh | Tư duy tạo ra tiền, Sách kinh điển làm giàu & bán hàng, Kinh doanh nhỏ, Bán hàng, Dòng tiền, Quản lý, Lãnh đạo, Tài chính cá nhân |
+| Vĩ mô & địa chính trị | Bản đồ tư duy vĩ mô; Tiền tệ, lãi suất & ngân hàng trung ương; Chu kỳ nợ & khủng hoảng; Địa chính trị, tài nguyên & bàn cờ quyền lực; Tầm nhìn quốc gia, hoá rồng & vĩ mô Việt Nam; Toàn cầu hoá, tư duy & kinh tế hành vi – tóm tắt sâu 31 cuốn sách (Bernanke, Dalio, Kindleberger, Yergin, Kissinger, Lý Quang Diệu, Đặng Phong, Kahneman…): câu chuyện, nguyên nhân – bản chất – mục đích, cách xử lý, hậu quả, phân tích đa chiều, bài học cho Việt Nam |
 | Công nghệ & xe cộ | Điện thoại & máy tính, Dùng AI, Ô tô – xe máy |
 | Văn hoá | Phong thuỷ (kèm góc nhìn thực tế) |
 | Ghi chép của tôi | Đắc nhân tâm khách hàng & livestream, Món ăn của tôi (58 công thức gia đình), Gia đình & hôn nhân, Hiểu người ái kỷ, Chăn gối, Marketing & làm giàu, Ăn uống sống khoẻ |
@@ -37,6 +38,10 @@ Mỗi mẹo đi theo một tình huống cụ thể: **bản chất vấn đề*
 
 Tải **[bo-cai/SoTayMeoVat.zip](https://tungnt36-maker.github.io/S-Tay-Kinh-Nghi-m/bo-cai/SoTayMeoVat.zip)**, giải nén, bấm đúp `CaiDat.bat`.
 Bộ cài tạo biểu tượng **So tay meo vat** (mở thành cửa sổ riêng, chạy không cần mạng) và **Cap nhat so tay meo vat** (tải bản mới nhất từ GitHub) trên Desktop và menu Start. Gỡ: `GoCaiDat.bat`.
+
+## Nhóm Vĩ mô & địa chính trị
+
+Nội dung nằm trong thư mục `nguon-vi-mo/` (mỗi nhóm sách một file Python). Sửa xong chạy `python nguon-vi-mo/build_vimo.py` để ghép lại vào `index.html` (chạy lại bao nhiêu lần cũng không trùng).
 
 ## Lưu ý
 
