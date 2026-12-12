@@ -10,7 +10,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 INDEX = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent / "index.html"
 GROUP_NAME = "Vĩ mô & địa chính trị"
-MODULES = ["g0_ban_do", "g11_viet_nam", "g6_cong_cu", "g7_chu_ky", "g1_tien_te", "g2_khung_hoang", "g3_dia_chinh_tri",
+MODULES = ["g0_ban_do", "g11_viet_nam", "g12_vimo_vn", "g13_bds_vn", "g6_cong_cu", "g7_chu_ky", "g1_tien_te", "g2_khung_hoang", "g3_dia_chinh_tri",
            "g8_trung_quoc_vn", "g4_quoc_gia", "g5_tu_duy", "g9_du_bao", "g10_luyen_tap"]
 
 e = lambda s: html.escape(str(s), quote=False)
