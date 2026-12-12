@@ -45,9 +45,35 @@ def fmt(s):
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
 
 
+def load_vis():
+    vis = {}
+    for f in sorted(HERE.glob("minh_hoa_*.py")):
+        spec = importlib.util.spec_from_file_location(f.stem, f)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        vis.update(mod.VIS)
+    return vis
+
+
+_spec = importlib.util.spec_from_file_location("ve_hinh", HERE / "ve_hinh.py")
+VE = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(VE)
+VIS = load_vis()
+USED = set()
+
+
+def find_vis(d):
+    for k, v in VIS.items():
+        if d["t"].startswith(k):
+            USED.add(k)
+            return v
+    return None
+
+
 def build_html(d):
     k = d.get("kind", "su")
     p = [WRAP]
+    p.append(VE.render(find_vis(d)))
     if k == "key":
         p.append(sec("🎯 Tác giả muốn nói điều gì", d.get("tg"), "#7b2cbf"))
         p.append(sec("📌 Ý chính cần nhớ", d.get("yc"), "#1d6fb8"))
@@ -116,6 +142,13 @@ def main():
     h = h[:a] + json.dumps(G, ensure_ascii=False) + h[a + end:]
     INDEX.write_text(h, encoding="utf-8")
     print(f"Đã ghép {len(rows_new)} mục, {len(cats_new)} chủ đề. Tổng mục: {len(T)}")
+    print(f"Minh hoạ: {len(USED)}/{len(rows_new)} mục có hình")
+    miss = [r[1] for r in rows_new if not any(r[1].split(" · ", 1)[1].replace("🔑 Key cả cuốn: ", "").startswith(k) for k in VIS)]
+    if miss:
+        print("Chưa có hình:", *miss[:100], sep="\n  ")
+    bad = [k for k in VIS if k not in USED]
+    if bad:
+        print("Khoá minh hoạ không khớp mục nào:", bad)
 
 
 if __name__ == "__main__":

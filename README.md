@@ -41,7 +41,7 @@ Bộ cài tạo biểu tượng **So tay meo vat** (mở thành cửa sổ riên
 
 ## Nhóm Vĩ mô & địa chính trị
 
-Nội dung nằm trong thư mục `nguon-vi-mo/` (mỗi nhóm sách một file Python). Sửa xong chạy `python nguon-vi-mo/build_vimo.py` để ghép lại vào `index.html` (chạy lại bao nhiêu lần cũng không trùng).
+Nội dung nằm trong thư mục `nguon-vi-mo/` (mỗi nhóm sách một file `g*.py`; hình minh hoạ – dòng thời gian, chuỗi nhân quả, biểu đồ số liệu – ở các file `minh_hoa_*.py`, cách vẽ ở `ve_hinh.py`). Sửa xong chạy `python nguon-vi-mo/build_vimo.py` để ghép lại vào `index.html` (chạy lại bao nhiêu lần cũng không trùng).
 
 ## Lưu ý
 
