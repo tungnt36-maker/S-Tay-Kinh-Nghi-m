@@ -10,7 +10,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 INDEX = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent / "index.html"
 GROUP_NAME = "Vĩ mô & địa chính trị"
-MODULES = ["g0_ban_do", "g1_tien_te", "g2_khung_hoang", "g3_dia_chinh_tri", "g4_quoc_gia", "g5_tu_duy"]
+MODULES = ["g0_ban_do", "g11_viet_nam", "g6_cong_cu", "g7_chu_ky", "g1_tien_te", "g2_khung_hoang", "g3_dia_chinh_tri",
+           "g8_trung_quoc_vn", "g4_quoc_gia", "g5_tu_duy", "g9_du_bao", "g10_luyen_tap"]
 
 e = lambda s: html.escape(str(s), quote=False)
 WRAP = '<div style="display:flex;flex-direction:column;gap:14px;font-size:16.5px;line-height:1.65;color:var(--ink);text-align:left">'
@@ -62,7 +63,32 @@ VIS = load_vis()
 USED = set()
 
 
+def load_vnh():
+    f = HERE / "vn_hoc.py"
+    if not f.exists():
+        return {}
+    spec = importlib.util.spec_from_file_location("vn_hoc", f)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod.VNH
+
+
+VNH = load_vnh()
+
+
+def find_vnh(d):
+    if d.get("vnh"):
+        return d["vnh"]
+    for k, v in VNH.items():
+        if d["t"].startswith(k):
+            return v
+    return None
+
+
 def find_vis(d):
+    if d.get("vis"):
+        USED.add("inline:" + d["t"])
+        return d["vis"]
     for k, v in VIS.items():
         if d["t"].startswith(k):
             USED.add(k)
@@ -84,9 +110,22 @@ def build_html(d):
         p.append(sec("⚖️ Góc phản biện – giới hạn của cuốn sách", d.get("pb"), "#6b7280"))
     elif k == "map":
         p.append(sec("🗺️ Bản đồ đọc", d.get("bd"), "#7b2cbf"))
-        p.append(sec("🔗 Các cuốn nối với nhau thế nào", d.get("noi"), "#1d6fb8"))
+        p.append(sec("🔗 Các phần nối với nhau thế nào", d.get("noi"), "#1d6fb8"))
         p.append(sec("🧰 Khung câu hỏi khi đọc tin", d.get("khung"), "#0f766e"))
         p.append(sec("🇻🇳 Áp vào Việt Nam & nhà đầu tư", d.get("vn"), "#c8102e"))
+    elif k in ("tool", "cycle", "plain"):
+        p.append(sec(d.get("kn_t", "🧰 Khung tư duy là gì"), d.get("kn"), "#7b2cbf"))
+        p.append(sec(d.get("co_t", "⚙️ Cơ chế – vì sao nó lặp lại"), d.get("co"), "#7b2cbf"))
+        p.append(sec(d.get("pha_t", "🔄 Các pha và dấu hiệu nhận biết"), d.get("pha"), "#1d6fb8"))
+        if d.get("vd"):
+            p.append(story(d.get("vd_t", "📖 Ví dụ làm mẫu"), d["vd"]))
+        if d.get("cc"):
+            p.append(story("📖 Câu chuyện", d["cc"]))
+        p.append(sec("🔍 Phân tích đa chiều", d.get("dc"), "#0f766e"))
+        p.append(sec("🔮 Lần tới có lặp lại không?", d.get("lap"), "#b45309"))
+        p.append(sec("⚠️ Bẫy khi dùng", d.get("bay"), "#6b7280"))
+        p.append(sec("📡 Dấu hiệu cần theo dõi", d.get("td"), "#6b7280"))
+        p.append(sec("🇻🇳 Áp vào Việt Nam", d.get("vn"), "#c8102e"))
     else:
         if d.get("cc"):
             p.append(story("📖 Câu chuyện – diễn biến", d["cc"]))
@@ -96,6 +135,11 @@ def build_html(d):
         p.append(sec("🔍 Phân tích đa chiều", d.get("dc"), "#0f766e"))
         p.append(sec("💡 Bài học cho tương lai", d.get("bh"), "#c8102e"))
         p.append(sec("📡 Dấu hiệu cần theo dõi hôm nay", d.get("td"), "#6b7280"))
+    vnh = find_vnh(d)
+    if vnh:
+        p.append('<div style="background:rgba(200,16,46,.08);border:1.5px solid #c8102e;border-radius:12px;padding:10px 12px">'
+                 '<div style="font-weight:800;color:#c8102e;margin-bottom:4px">🇻🇳 Việt Nam cần học gì – rút ra gì</div>'
+                 '<ul style="margin:4px 0 0;padding-left:20px">' + "".join(f'<li style="margin:5px 0">{fmt(x)}</li>' for x in vnh) + '</ul></div>')
     p.append("</div>")
     return "".join(x for x in p if x)
 
@@ -105,6 +149,7 @@ def rows():
     for m in MODULES:
         f = HERE / f"{m}.py"
         if not f.exists():
+            print("  (chưa có file", f.name + ")")
             continue
         spec = importlib.util.spec_from_file_location(m, f)
         mod = importlib.util.module_from_spec(spec)
@@ -142,11 +187,15 @@ def main():
     h = h[:a] + json.dumps(G, ensure_ascii=False) + h[a + end:]
     INDEX.write_text(h, encoding="utf-8")
     print(f"Đã ghép {len(rows_new)} mục, {len(cats_new)} chủ đề. Tổng mục: {len(T)}")
-    print(f"Minh hoạ: {len(USED)}/{len(rows_new)} mục có hình")
-    miss = [r[1] for r in rows_new if not any(r[1].split(" · ", 1)[1].replace("🔑 Key cả cuốn: ", "").startswith(k) for k in VIS)]
+    print(f"Minh hoạ: {sum('🖼️ Minh hoạ' in r[7] for r in rows_new)}/{len(rows_new)} mục có hình; "
+          f"có mục Việt Nam: {sum('🇻🇳 Việt Nam cần học gì' in r[7] or 'Áp vào Việt Nam' in r[7] for r in rows_new)}")
+    miss = [r[1] for r in rows_new if "🖼️ Minh hoạ" not in r[7]]
     if miss:
         print("Chưa có hình:", *miss[:100], sep="\n  ")
-    bad = [k for k in VIS if k not in USED]
+    bad = [k for k in list(VIS) if k not in USED]
+    badv = [k for k in VNH if not any(r[1].split(" · ", 1)[1].replace("🔑 Key cả cuốn: ", "").startswith(k) for r in rows_new)]
+    if badv:
+        print("Khoá bài học VN không khớp:", badv)
     if bad:
         print("Khoá minh hoạ không khớp mục nào:", bad)
 
