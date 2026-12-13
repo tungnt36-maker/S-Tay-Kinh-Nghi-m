@@ -120,7 +120,7 @@ def main():
     a = h.index("const GROUPS=") + len("const GROUPS=")
     G, end = json.JSONDecoder().raw_decode(h[a:])
     G = [g for g in G if g[0] != GROUP_NAME]
-    pos = next((i + 1 for i, g in enumerate(G) if g[0].startswith("Tiền & kinh doanh")), len(G))
+    pos = len(G)  # cuối sổ tay, sau nhóm Vĩ mô
     G.insert(pos, [GROUP_NAME, [c[0] for c in cats_new]])
     h = h[:a] + json.dumps(G, ensure_ascii=False) + h[a + end:]
     INDEX.write_text(h, encoding="utf-8")
