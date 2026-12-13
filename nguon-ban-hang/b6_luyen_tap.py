@@ -1,0 +1,53 @@
+# -*- coding: utf-8 -*-
+C = "bh_luyentap"
+CATS = [[C, "Lộ trình đọc 90 ngày & sổ luyện tập"]]
+B = "Luyện tập"
+
+ENTRIES = [
+dict(cat=C, kind="tool", b=B, t="Lộ trình 90 ngày: đọc 8 cuốn theo 4 giai đoạn, mỗi tuần áp dụng 1 kỹ năng",
+ c="Đọc 8 cuốn sách liền một lúc rồi không làm gì thì gần như vô ích. Lộ trình dưới đây chia 12 tuần theo đúng 4 giai đoạn bán hàng: mỗi giai đoạn đọc 2 cuốn (chỉ cần các mục 🔑 và ý chính), và mỗi tuần áp dụng ngay một kỹ năng với khách thật.",
+ vis=dict(tl=[("Tuần 1–3 · GĐ1", "Fanatical Prospecting + Never Eat Alone → chặn giờ vàng, đo phễu, lập lịch chăm khách cũ"),
+              ("Tuần 4–6 · GĐ2", "SPIN Selling + Challenger Sale → viết bộ câu hỏi P–I–N, chuẩn bị 1 'bài dạy' 3 phút"),
+              ("Tuần 7–9 · GĐ3", "Influence + To Sell Is Human → bộ bằng chứng thật cho 7 nguyên lý, câu giới thiệu 1 dòng"),
+              ("Tuần 10–12 · GĐ4", "Never Split the Difference + Way of the Wolf → nhắc lại, gọi tên cảm xúc, 12 câu từ chối, khung 3 điểm 10"),
+              ("!Ngày 90", "So phễu tháng 3 với tháng 1: tầng nào đã tốt lên? chọn kỹ năng cho 90 ngày tiếp")]),
+ kn=["Học theo kiểu 'đọc ít – làm ngay – đo lại': mỗi tuần một kỹ năng, áp dụng với ít nhất 5 khách thật.", "Không cần đọc hết từng trang; mục 🔑 trong sổ tay này là bản cô đọng."],
+ pha=["**Tuần 1:** chặn giờ vàng, đếm phễu hiện tại.", "**Tuần 2:** đa kênh – 5 lần chạm cho mỗi khách mới.", "**Tuần 3:** lịch chăm sóc khách cũ + xin giới thiệu.",
+      "**Tuần 4:** câu hỏi Vấn đề; **Tuần 5:** câu hỏi Hệ quả & Lợi ích; **Tuần 6:** 'bài dạy' kiểu Challenger, nói đúng người ra quyết định.",
+      "**Tuần 7:** đáp trả + bằng chứng xã hội thật; **Tuần 8:** thang cam kết; **Tuần 9:** thấu cảm + câu giới thiệu 1 dòng.",
+      "**Tuần 10:** nhắc lại + gọi tên cảm xúc; **Tuần 11:** 12 câu từ chối; **Tuần 12:** buổi gặp theo 'đường thẳng' + chẩn đoán 3 điểm 10."],
+ mau=[("Tự hỏi mỗi tối Chủ nhật", "Tuần này mình đã áp dụng kỹ năng gì với bao nhiêu khách? Điều gì hiệu quả? Tuần tới mình làm khác điều gì?")],
+ vn=["**BĐS:** tuần 4–6 quan trọng nhất (hỏi đúng ở/đầu tư, khả năng trả nợ).", "**Ô tô:** tuần 7–9 (thiện cảm, cam kết lái thử) và tuần 3 (hậu mãi, giới thiệu).", "**Chứng khoán:** tuần 6 (dạy về rủi ro) và tuần 10 (đồng cảm khi khách thua lỗ)."],
+ bay=["Đọc để biết rồi không làm.", "Thử một lần thấy chưa hiệu quả là bỏ – mỗi kỹ năng cần khoảng 10–20 lần áp dụng mới thành phản xạ."],
+ ad=["In lộ trình, đánh dấu tuần hiện tại.", "Tìm một 'bạn tập' cùng nghề để đóng vai mỗi tuần."],
+ vs="Kỹ năng bán hàng là kỹ năng thực hành; một kỹ năng làm mỗi tuần hơn mười kỹ năng biết mà không làm.",
+ sl="đọc hết rồi mới làm; học mẹo chốt trước khi biết tìm khách và hỏi nhu cầu.",
+ ng="Tổng hợp 8 cuốn của nhóm; ghi chép riêng"),
+
+dict(cat=C, kind="tool", b=B, t="Bảng theo dõi tuần: 6 con số người bán giỏi luôn nhìn",
+ c="Người bán giỏi biết chính xác mình đang ở đâu nhờ vài con số đơn giản, ghi mỗi tuần. Nhìn con số, họ biết nên tìm thêm khách, hỏi kỹ hơn, hay luyện kỹ năng chốt – thay vì đoán mò và lo lắng.",
+ vis=dict(so=dict(t="Ví dụ phễu 8 tuần của một môi giới (Minh họa)", x=["T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8"],
+                  s=[["Cuộc nói chuyện có chất lượng", [20, 24, 25, 30, 32, 31, 35, 36]], ["Cuộc hẹn / xem nhà / lái thử", [4, 5, 5, 7, 8, 8, 9, 10]], ["Chốt", [0, 1, 0, 1, 1, 2, 1, 2]]], u="lần/tuần")),
+ kn=["**6 con số:** (1) liên hệ mới, (2) cuộc nói chuyện có chất lượng, (3) cuộc hẹn, (4) đề xuất/báo giá, (5) chốt, (6) số khách được giới thiệu.", "Thêm 1 dòng định tính: kỹ năng đang luyện và điều học được tuần này."],
+ co=["Thứ đo được thì cải thiện được.", "Con số tách cảm xúc khỏi đánh giá: tuần không chốt nhưng số hẹn tăng là tuần tốt."],
+ pha=["Lập bảng 6 cột (Excel, Google Sheets hoặc sổ tay).", "Cuối mỗi ngày ghi 2 phút.", "Thứ Hai đầu tuần: xem tầng nào rò nhất, chọn 1 việc khắc phục."],
+ vn=["**BĐS:** thêm cột 'số lần dẫn xem'.", "**Ô tô:** thêm cột 'lái thử'.", "**Chứng khoán:** thêm cột 'tài khoản có nạp tiền' và 'khách được rà soát kế hoạch'."],
+ bay=["Đo quá nhiều chỉ số rồi bỏ cuộc vì mệt.", "Làm đẹp số liệu để báo cáo – tự lừa mình."],
+ ad=["Lập bảng ngay hôm nay, điền từ tuần này.", "Mỗi tháng xem lại 4 tuần để thấy xu hướng."],
+ vs="Một bảng đơn giản thay cho cả trăm lần lo lắng 'tháng này có đủ doanh số không'.",
+ sl="chỉ nhìn số chốt; không ghi chép.",
+ ng="Jeb Blount – Fanatical Prospecting; ghi chép riêng"),
+
+dict(cat=C, kind="tool", b=B, t="Phiếu 5 phút sau mỗi buổi gặp khách: tiến bộ nhanh nhất là tự chấm điểm",
+ c="Người chơi thể thao xem lại băng ghi hình sau trận; người bán hàng giỏi cũng 'xem lại' sau mỗi buổi gặp. Một phiếu 5 phút với 8 câu hỏi giúp mình thấy rõ đã làm tốt gì, bỏ sót gì, và bước tiếp theo với khách là gì.",
+ vis=dict(ch=[("Nhu cầu", "khách thật sự cần gì? ai quyết? nỗi lo lớn nhất?"), ("Câu hỏi", "mình đã hỏi Vấn đề – Hệ quả – Lợi ích chưa? ai nói nhiều hơn?"), ("Niềm tin", "3 điểm: sản phẩm, mình, công ty – điểm nào còn thấp?"), ("Từ chối", "khách băn khoăn gì? mình đáp thế nào? lý do thật là gì?"), ("Bước tiếp", "việc gì, ngày nào? lần sau mình làm khác điều gì?")]),
+ kn=["Viết ngay trong 10 phút sau buổi gặp, khi còn nhớ rõ.", "Viết ngắn, thật, không cần đẹp."],
+ pha=["1. Khách cần gì (bằng lời của khách)?", "2. Ai quyết định, ai ảnh hưởng?", "3. Mình hỏi được những câu Hệ quả nào?", "4. Tỷ lệ mình nói / khách nói khoảng bao nhiêu?", "5. Điểm tin (1–10) với sản phẩm – mình – công ty?", "6. Khách từ chối/băn khoăn điều gì, lý do thật?", "7. Bước tiếp theo đã thống nhất (ngày, việc)?", "8. Lần sau mình làm khác điều gì?"],
+ mau=[("Tin nhắn sau buổi gặp (từ phiếu)", "Cảm ơn anh chị đã dành thời gian hôm nay. Em tóm lại: anh chị cần 3 phòng ngủ, gần trường, trả góp dưới 25 triệu. Như đã hẹn, sáng Chủ nhật 9 giờ mình đi xem căn B7 nhé.")],
+ vn=["Áp dụng như nhau cho cả 3 ngành; với chứng khoán, lưu phiếu cũng là bằng chứng mình đã tư vấn rủi ro đầy đủ."],
+ bay=["Chỉ viết khi buổi gặp thất bại – buổi thành công cũng cần biết vì sao thành công."],
+ ad=["Làm mẫu phiếu trên điện thoại, dùng cho mọi buổi gặp trong 30 ngày tới.", "Cuối tháng đọc lại 10 phiếu, tìm lỗi lặp lại."],
+ vs="Tự chấm điểm đều đặn biến mỗi buổi gặp thành một buổi học.",
+ sl="gặp xong là quên, lần sau mắc lại lỗi cũ.",
+ ng="Ray Dalio – Principles (tinh thần tự rà soát); Neil Rackham – SPIN Selling; ghi chép riêng"),
+]
