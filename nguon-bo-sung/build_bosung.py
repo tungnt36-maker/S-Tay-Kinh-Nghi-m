@@ -75,9 +75,32 @@ def f7(d):
     return "".join(x for x in p if x)
 
 
+_BH = None
+
+
+def rich(d):
+    """Bài dạng 'bản chất – minh hoạ' (khuôn nhóm Vĩ mô/Bán hàng): dùng build_html của build_banhang.py."""
+    global _BH
+    if _BH is None:
+        sp = importlib.util.spec_from_file_location("build_banhang", HERE.parent / "nguon-ban-hang" / "build_banhang.py")
+        _BH = importlib.util.module_from_spec(sp)
+        sp.loader.exec_module(_BH)
+    _BH.NGANH = d.get("vn_t", "🎯 Áp vào đời thường")
+    h = _BH.build_html(d)
+    v = d.get("vis") or {}
+    for key, goc in (("ch_t", "🔗 Chuỗi nhân quả – nhìn ra bản chất"), ("tl_t", "🕰️ Dòng thời gian"), ("wl_t", "⚖️ Nên làm – Nên tránh")):
+        if v.get(key):
+            h = h.replace(goc, _BH.e(v[key]), 1)
+    if d.get("raw"):
+        mark = "🖼️ Minh hoạ</div>"
+        raw = "".join(d["raw"])
+        h = h.replace(mark, mark + raw, 1) if mark in h else h.replace(_BH.WRAP, _BH.WRAP + '<div style="font-weight:800;font-size:17px">🖼️ Minh hoạ</div>' + raw, 1)
+    return h
+
+
 def row(d):
     src = d["ng"] + (f" – {CAP_NHAT}" if d.get("law") else "")
-    return [d["cat"], f'{d["sub"]} · {d["t"]}', d["c"], d["ad"], d["vs"], "Sai lầm hay gặp: " + d["sl"], src, f7(d)]
+    return [d["cat"], f'{d["sub"]} · {d["t"]}', d["c"], d["ad"], d["vs"], "Sai lầm hay gặp: " + d["sl"], src, rich(d) if d.get("kind") else f7(d)]
 
 
 def load():
