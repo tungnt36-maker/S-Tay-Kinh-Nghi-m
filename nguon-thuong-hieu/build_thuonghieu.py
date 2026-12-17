@@ -12,7 +12,7 @@ INDEX = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent / "index.html"
 GROUP_NAME = "Thương hiệu cá nhân – video lộ mặt, bài viết, phễu"
 SAU_NHOM = "Bán hàng giá trị cao – BĐS, ô tô, chứng khoán"
 PREFIX = "th_"
-MODULES = ["t0_ban_do", "t1_dinh_vi", "t2_noi_dung", "t6_video_thao_luan", "t3_pheu", "t4_ky_luat", "t5_nghe"]
+MODULES = ["t0_ban_do", "t1_dinh_vi", "t2_noi_dung", "t6_video_thao_luan", "t7_chu_de_video", "t3_pheu", "t4_ky_luat", "t5_nghe"]
 
 
 def _load(name, path):
