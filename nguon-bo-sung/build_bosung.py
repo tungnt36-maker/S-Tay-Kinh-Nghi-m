@@ -15,6 +15,7 @@ MODULES = sorted(p.stem for p in HERE.glob("m*.py"))
 NEW_GROUP = ("Pháp luật đời sống", "Nhà cửa & đời sống")   # (tên nhóm, đặt sau nhóm này)
 PREFIX = "pl_"
 CAP_NHAT = "cập nhật 12/2026"
+SAU = {}      # tên bài -> tiền tố nhóm con: đặt ngay sau bài cuối của nhóm đó (d["sau"])
 DAU = set()   # tên các bài đặt ở ĐẦU mục (d["dau"]=True)
 
 _spec = importlib.util.spec_from_file_location("ve_hinh", HERE.parent / "nguon-vi-mo" / "ve_hinh.py")
@@ -89,6 +90,8 @@ def load():
         for d in mod.ENTRIES:
             assert len(d["ad"]) >= 4, d["t"]
             rows.append(row(d))
+            if d.get("sau"):
+                SAU[rows[-1][1]] = d["sau"]
             if d.get("dau"):
                 DAU.add(rows[-1][1])
     return cats, rows
@@ -108,7 +111,15 @@ def main():
     T = [t for t in T if not str(t[0]).startswith(PREFIX) and not (t[1] in titles)]
     dem = {}
     for r in rows_new:
-        if r[1] in DAU:  # bài đặt ĐẦU mục, giữ đúng thứ tự trong module
+        if r[1] in SAU:  # đặt sau nhóm con chỉ định, giữ thứ tự module
+            key = ("sau", SAU[r[1]])
+            if key in dem:   # ngay sau bài vừa chèn trước đó (tìm lại theo tên vì chỉ số có thể đã dịch)
+                pos = next(k for k, t in enumerate(T) if t[1] == dem[key]) + 1
+            else:
+                pos = max(k for k, t in enumerate(T) if t[0] == r[0] and t[1].startswith(SAU[r[1]] + " · ")) + 1
+            T.insert(pos, r)
+            dem[key] = r[1]
+        elif r[1] in DAU:  # bài đặt ĐẦU mục, giữ đúng thứ tự trong module
             pos = min(k for k, t in enumerate(T) if t[0] == r[0]) if r[0] not in dem else dem[r[0]]
             T.insert(pos, r)
             dem[r[0]] = pos + 1

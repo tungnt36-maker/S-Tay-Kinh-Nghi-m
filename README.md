@@ -53,7 +53,7 @@ Nội dung nằm trong `nguon-ban-hang/` (mỗi giai đoạn một file `b*.py`,
 
 Chạy theo thứ tự (mỗi bước chạy lại không trùng):
 
-1. `python nguon-bo-sung/build_bosung.py` – nhóm Pháp luật đời sống (`m1`–`m6`), bài thêm cho Tài chính cá nhân (`m7` bảo hiểm, nghỉ hưu) Mẹ & bé (`m8` con tuổi teen), Vấn đề thường gặp (`m9` học để hiểu bản chất), và 8 bài đặt ĐẦU mục Sức khoẻ (`m10`: giảm cân, đỗ đen, lưng, chân – hình bài tập tự vẽ trong `ve_tap.py`; bài có `dau=True` được đặt đầu mục).
+1. `python nguon-bo-sung/build_bosung.py` – nhóm Pháp luật đời sống (`m1`–`m6`), bài thêm cho Tài chính cá nhân (`m7` bảo hiểm, nghỉ hưu) Mẹ & bé (`m8` con tuổi teen), Vấn đề thường gặp (`m9` học để hiểu bản chất), và 8 bài đặt ĐẦU mục Sức khoẻ (`m10`: giảm cân, đỗ đen, lưng, chân – hình bài tập tự vẽ trong `ve_tap.py`; bài có `dau=True` được đặt đầu mục), `m11` Sáu trụ cột cuộc đời (8 bài, `sau="Bản đồ cuộc đời"` – đặt ngay sau nhóm đó).
 2. `python nguon-ban-hang/build_banhang.py` – nhóm Bán hàng (kể cả `b7` kịch bản, `b8` tình huống, `ad_them.py` bước làm bổ sung).
 3. `python nguon-bo-sung/lam_day.py` – làm dày mục Nấu ăn, Học tập (`day_*.py`, khoá theo tên mẹo).
 4. `python nguon-bo-sung/sua_nho.py` – cập nhật mẹo cũ theo quy định mới, gắn nhãn kiểm tra văn bản hiện hành.
