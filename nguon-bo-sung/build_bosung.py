@@ -76,6 +76,7 @@ def f7(d):
 
 
 _BH = None
+_VM = None
 
 
 def rich(d):
@@ -86,9 +87,17 @@ def rich(d):
         _BH = importlib.util.module_from_spec(sp)
         sp.loader.exec_module(_BH)
     _BH.NGANH = d.get("vn_t", "🎯 Áp vào đời thường")
-    h = _BH.build_html(d)
+    if d.get("engine") == "vimo":   # khuôn nhóm Vĩ mô (nguyên nhân – hậu quả – lần tới có lặp lại không…)
+        global _VM
+        if _VM is None:
+            sp = importlib.util.spec_from_file_location("build_vimo", HERE.parent / "nguon-vi-mo" / "build_vimo.py")
+            _VM = importlib.util.module_from_spec(sp)
+            sp.loader.exec_module(_VM)
+        h = _VM.build_html(d)
+    else:
+        h = _BH.build_html(d)
     v = d.get("vis") or {}
-    for key, goc in (("ch_t", "🔗 Chuỗi nhân quả – nhìn ra bản chất"), ("tl_t", "🕰️ Dòng thời gian"), ("wl_t", "⚖️ Nên làm – Nên tránh")):
+    for key, goc in (("ch_t", "🔗 Chuỗi nhân quả – nhìn ra bản chất"), ("tl_t", "🕰️ Dòng thời gian"), ("wl_t", "⚖️ Nên làm – Nên tránh"), ("wl_t", "⚖️ Ai được – ai mất")):
         if v.get(key):
             h = h.replace(goc, _BH.e(v[key]), 1)
     if d.get("raw"):
