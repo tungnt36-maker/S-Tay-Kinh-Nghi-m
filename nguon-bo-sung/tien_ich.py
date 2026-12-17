@@ -88,10 +88,12 @@ def main():
     if "/*doctiep*/" not in h:
         k = h.index("drawChips();drawGrid();route();\n}\n</script>")
         h = h[:k] + JS + h[k:]
-    # (d) SEO
-    if "<!--seo-->" not in h:
-        h = h.replace('<html>', '<html lang="vi">', 1) if '<html>' in h else h
-        h = h.replace("<title>Sổ tay mẹo vặt</title>", "<title>Sổ tay mẹo vặt – gần 4.000 mẹo kinh nghiệm sống đã kiểm chứng</title>" + SEO, 1)
+    # (d) đã bỏ SEO cho GitHub (12/2026): gỡ khối thẻ cũ nếu còn
+    if "<!--seo-->" in h:
+        k = h.index("<!--seo-->")
+        j = h.index("</script>", k) + len("</script>")
+        h = h[:k] + h[j:]
+        h = h.replace("<title>Sổ tay mẹo vặt – gần 4.000 mẹo kinh nghiệm sống đã kiểm chứng</title>", "<title>Sổ tay mẹo vặt</title>", 1)
     a = h.index("const T=") + 8
     T, end = json.JSONDecoder().raw_decode(h[a:])
     names = [t[1] for t in T]

@@ -16,7 +16,7 @@ NHU_CAU = [
  ("👨‍👩‍👧", "Vợ chồng, con cái, gia đình", [("Nhân + duyên = quả", "Nguyên lý · Nhân + duyên"), ("Con tuổi teen", "Con tuổi teen · "), ("Hẹn hò & chọn người", "Hẹn hò & chọn người · "), ("Kỹ năng chăn gối – bản chất", "Kỹ năng chăn gối – bản chất & luyện tập · Bản đồ")]),
  ("🧠", "Hiểu người, giữ cảm xúc, tránh bị thao túng", [("Ai cũng hành động vì lợi ích", "Trục chính: lợi ích · "), ("Cơn giận bốc lên", "Cảm xúc của mình · "), ("Hiểu người ái kỷ", "Hiểu đúng · Người ái kỷ"), ("Mọi chiêu lừa đánh vào cảm xúc", "Hiểu đúng · Mọi chiêu lừa")]),
  ("🛑", "Cờ bạc, forex, nghiện – thoát ra", [("Dopamine là chất THÈM", "Bản chất · Dopamine")]),
- ("📚", "Học nhanh, dạy con học, dùng AI", [("Học để hiểu bản chất", "Học để hiểu bản chất · Học không phải"), ("Học có bằng chứng", "Cách học có bằng chứng · "), ("Bản đồ dùng AI", "① Hiểu AI · Bản đồ")]),
+ ("📚", "Học nhanh, dạy con học, dùng AI", [("Học để hiểu bản chất", "Học để hiểu bản chất · Học không phải"), ("Học có bằng chứng", "Cách học có bằng chứng · "), ("Bản đồ dùng AI", "① Hiểu AI · Bản đồ"), ("AI làm SEO web", "⑧ AI làm SEO web · Bản đồ")]),
  ("🏠", "Nhà cửa, nấu ăn, xe cộ, điện thoại", [("Nhà gọn không mất cuối tuần", "Dọn dẹp · "), ("Bốn trụ cột của món ngon", "Bí quyết đầu bếp · Bốn trụ cột"), ("Tai nạn ô tô đến từ 3 nguyên nhân", "Hiểu gốc · Tai nạn"), ("Bảo vệ điện thoại – tài khoản", "Hiểu gốc · Điện thoại")]),
 ]
 

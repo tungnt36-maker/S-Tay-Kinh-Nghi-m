@@ -76,7 +76,8 @@ Thấy mẹo sai hoặc muốn bổ sung, hãy mở Issue hoặc gửi Pull Requ
 - `so_do_1_phut.py` nay phủ **mọi mẹo chưa có hình** (dùng lớp CSS `.sd` cho gọn, dựng lại mỗi lần chạy).
 - `day_mong.py`: làm dày 142 mẹo mỏng (chăn gối, phong thuỷ, món ăn, làm đẹp, giao tiếp…).
 - `m16_vande_lo_trinh.py`: bài đầu tiên "Lộ trình đọc theo nhu cầu" (liên kết `data-ttl` mở mẹo theo tên).
-- `tien_ich.py` (chạy CUỐI): JS mở mẹo theo tên, khung "🔗 Đọc tiếp" cho 6 cụm chủ đề trùng ý, cập nhật nguồn pháp lý (Luật BVDLCN 2025; luật BĐS sửa đổi hiệu lực 1/7/2027), thẻ SEO; báo liên kết hỏng.
-- `fix/seo.py` (trong push.sh): bỏ tên ở nhà của con khỏi bản công khai, sinh `muc-luc.html`, `sitemap.xml`, `robots.txt`.
+- `tien_ich.py` (chạy CUỐI): JS mở mẹo theo tên, khung "🔗 Đọc tiếp" cho 6 cụm chủ đề trùng ý, cập nhật nguồn pháp lý (Luật BVDLCN 2025; luật BĐS sửa đổi hiệu lực 1/7/2027), gỡ thẻ SEO cũ; báo liên kết hỏng.
+- `fix/seo.py` (trong push.sh): chỉ còn việc bỏ tên ở nhà của con khỏi bản công khai (đã bỏ SEO cho GitHub theo yêu cầu).
+- `m17_ai_seo.py`: 9 bài '⑧ AI làm SEO web' trong mục Dùng AI (ví dụ chungkhoanso.com.vn).
 
 Thứ tự pipeline: build_bosung → build_banhang → build_thuonghieu → lam_day → sua_nho → so_do_1_phut → tien_ich.
