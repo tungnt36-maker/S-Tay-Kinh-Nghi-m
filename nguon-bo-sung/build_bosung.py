@@ -142,7 +142,8 @@ def main():
     titles = {r[1] for r in rows_new}
     T = [t for t in T if not str(t[0]).startswith(PREFIX) and not (t[1] in titles)]
     dem = {}
-    for r in rows_new:
+    # bài 'sau=' chèn SAU CÙNG, để nhóm con được chỉ định (có thể do module khác thêm) đã có mặt
+    for r in [x for x in rows_new if x[1] not in SAU] + [x for x in rows_new if x[1] in SAU]:
         if r[1] in SAU:  # đặt sau nhóm con chỉ định, giữ thứ tự module
             key = ("sau", SAU[r[1]])
             if key in dem:   # ngay sau bài vừa chèn trước đó (tìm lại theo tên vì chỉ số có thể đã dịch)
