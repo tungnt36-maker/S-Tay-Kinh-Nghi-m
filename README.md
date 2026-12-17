@@ -16,7 +16,8 @@ Mỗi mẹo đi theo một tình huống cụ thể: **bản chất vấn đề*
 | Sức khoẻ & cơ thể | Sức khoẻ & phòng bệnh, Thể thao (lộ trình tập theo tuần), Làm đẹp, Mẹ & bé, Sức khoẻ tình dục |
 | Con người & tâm lý | Đắc nhân tâm, Giao tiếp, Đối nhân xử thế, Tâm lý, Tình yêu, Tư duy, Học tập |
 | Tiền & kinh doanh | Tư duy tạo ra tiền, Sách kinh điển làm giàu & bán hàng, Kinh doanh nhỏ, Bán hàng, Dòng tiền, Quản lý, Lãnh đạo, Tài chính cá nhân |
-| Bán hàng giá trị cao – BĐS, ô tô, chứng khoán | 31 mục, 7 chủ đề theo 4 giai đoạn: Tìm khách & xây phễu (Fanatical Prospecting, Never Eat Alone); Khai thác nhu cầu (SPIN Selling, The Challenger Sale); Thuyết phục & niềm tin (Influence, To Sell Is Human); Đàm phán & chốt (Never Split the Difference, Way of the Wolf – kèm bài học đạo đức); áp vào từng ngành, 12 câu từ chối hay gặp, ranh giới pháp lý; lộ trình 90 ngày. Mọi mục có hình minh hoạ và câu nói mẫu |
+| Pháp luật đời sống | 47 bài, 7 chủ đề: bản đồ pháp lý một đời người; nhà đất (sổ đỏ, đặt cọc, công chứng, dự án, cho thuê, thế chấp, tặng cho); thừa kế – di chúc – hôn nhân; thuế & phí (TNCN 5 bậc 2026, bán nhà, hộ kinh doanh, ưu đãi VNeID); lao động – BHXH – BHYT – thất nghiệp – thai sản; giấy tờ, VNeID, cư trú; vay mượn, giao thông, tranh chấp, lừa đảo. Mỗi bài có hình/bảng và ô “Căn cứ pháp lý (cập nhật 12/2026)” |
+| Bán hàng giá trị cao – BĐS, ô tô, chứng khoán | 59 mục, 9 chủ đề (thêm 13 kịch bản gọi điện – nhắn tin và 15 tình huống thật theo ngành) theo 4 giai đoạn: Tìm khách & xây phễu (Fanatical Prospecting, Never Eat Alone); Khai thác nhu cầu (SPIN Selling, The Challenger Sale); Thuyết phục & niềm tin (Influence, To Sell Is Human); Đàm phán & chốt (Never Split the Difference, Way of the Wolf – kèm bài học đạo đức); áp vào từng ngành, 12 câu từ chối hay gặp, ranh giới pháp lý; lộ trình 90 ngày. Mọi mục có hình minh hoạ và câu nói mẫu |
 | Vĩ mô & địa chính trị | 178 mục, 14 chủ đề: 🇻🇳 Việt Nam rút ra gì (tổng hợp); Vĩ mô Việt Nam (thể chế, NHNN, bộ tứ lãi suất – tín dụng – đầu tư công – tỷ giá, kênh truyền dẫn, bảng điều khiển 12 chỉ số); Chu kỳ bất động sản Việt Nam 1993–2026 (6 chu kỳ, 5 pha, nguồn vốn, pháp lý, checklist, kịch bản 2027–2030); Hộp công cụ tư duy chuyên gia; Bản đồ chu kỳ; Tiền tệ; Khủng hoảng; Địa chính trị; Tư duy chiến lược Trung Quốc & ngoại giao Việt Nam (Tôn Tử, Kissinger, Doshi, Genève – Paris – Đổi mới); Quốc gia; Tư duy; Dự báo, rủi ro & tương lai (Tetlock, Taleb, Yergin, Smil, Suleyman, Turchin); Sổ luyện tập dự báo có chấm điểm. Mọi mục có hình minh hoạ và phần 🇻🇳 Việt Nam cần học gì – rút ra gì |
 | Công nghệ & xe cộ | Điện thoại & máy tính, Dùng AI, Ô tô – xe máy |
 | Văn hoá | Phong thuỷ (kèm góc nhìn thực tế) |
@@ -47,6 +48,16 @@ Nội dung nằm trong thư mục `nguon-vi-mo/` (mỗi nhóm sách một file `
 ## Nhóm Bán hàng giá trị cao
 
 Nội dung nằm trong `nguon-ban-hang/` (mỗi giai đoạn một file `b*.py`, hình vẽ dùng chung `nguon-vi-mo/ve_hinh.py`). Sửa xong chạy `python nguon-ban-hang/build_banhang.py` để ghép lại vào `index.html` (chạy lại không trùng).
+
+## Bổ sung 12/2026 (thư mục `nguon-bo-sung/`)
+
+Chạy theo thứ tự (mỗi bước chạy lại không trùng):
+
+1. `python nguon-bo-sung/build_bosung.py` – nhóm Pháp luật đời sống (`m1`–`m6`), bài thêm cho Tài chính cá nhân (`m7` bảo hiểm, nghỉ hưu) và Mẹ & bé (`m8` con tuổi teen).
+2. `python nguon-ban-hang/build_banhang.py` – nhóm Bán hàng (kể cả `b7` kịch bản, `b8` tình huống, `ad_them.py` bước làm bổ sung).
+3. `python nguon-bo-sung/lam_day.py` – làm dày mục Nấu ăn, Học tập (`day_*.py`, khoá theo tên mẹo).
+4. `python nguon-bo-sung/sua_nho.py` – cập nhật mẹo cũ theo quy định mới, gắn nhãn kiểm tra văn bản hiện hành.
+5. `python nguon-bo-sung/so_do_1_phut.py` – thêm “🧭 Sơ đồ 1 phút” cho Vấn đề thường gặp, Tài chính cá nhân, Sức khoẻ.
 
 ## Lưu ý
 

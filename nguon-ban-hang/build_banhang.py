@@ -12,7 +12,7 @@ HERE = Path(__file__).resolve().parent
 INDEX = Path(sys.argv[1]) if len(sys.argv) > 1 else HERE.parent / "index.html"
 GROUP_NAME = "Bán hàng giá trị cao – BĐS, ô tô, chứng khoán"
 PREFIX = "bh_"
-MODULES = ["b0_ban_do", "b1_tim_khach", "b2_khai_thac", "b3_thuyet_phuc", "b4_chot_don", "b5_nganh", "b6_luyen_tap"]
+MODULES = ["b0_ban_do", "b1_tim_khach", "b2_khai_thac", "b3_thuyet_phuc", "b4_chot_don", "b5_nganh", "b7_kich_ban", "b8_tinh_huong", "b6_luyen_tap"]
 
 _spec = importlib.util.spec_from_file_location("ve_hinh", HERE.parent / "nguon-vi-mo" / "ve_hinh.py")
 VE = importlib.util.module_from_spec(_spec)
@@ -90,6 +90,10 @@ def build_html(d):
 
 
 def rows():
+    spec = importlib.util.spec_from_file_location("ad_them", HERE / "ad_them.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    EXTRA = m.EXTRA
     out, cats = [], []
     for m in MODULES:
         f = HERE / f"{m}.py"
@@ -101,7 +105,7 @@ def rows():
                 cats.append([cat, name])
         for d in mod.ENTRIES:
             title = d["t"] if d.get("kind") != "key" else "🔑 Key cả cuốn: " + d["t"]
-            out.append([d["cat"], f'{d["b"]} · {title}', d["c"], d.get("ad") or [], d.get("vs", ""),
+            out.append([d["cat"], f'{d["b"]} · {title}', d["c"], (d.get("ad") or []) + [x for x in EXTRA.get(d["t"], []) if x not in (d.get("ad") or [])], d.get("vs", ""),
                         ("Sai lầm hay gặp: " + d["sl"]) if d.get("sl") else "", d.get("ng", ""), build_html(d)])
     return cats, out
 
