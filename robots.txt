@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tungnt36-maker.github.io/S-Tay-Kinh-Nghi-m/sitemap.xml

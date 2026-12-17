@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 INDEX = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "index.html"
-CATS = sys.argv[2].split(",") if len(sys.argv) > 2 else ["vande", "taichinh", "suckhoe"]
+CATS = sys.argv[2].split(",") if len(sys.argv) > 2 else None   # None = mọi mục (12/2026: phủ sơ đồ cho toàn bộ mẹo chưa có hình)
 e = lambda s: html.escape(s, quote=False)
 
 
@@ -36,10 +36,27 @@ def goc_re(h7):
     return gist(plain(m.group(1))) if m else ""
 
 
+CSS = ('<style id="sodo-css">.sd{border:1px solid var(--line);border-radius:12px;padding:12px 12px 10px;background:var(--card)}'
+       '.sd>b{display:block;font-weight:800;margin-bottom:8px}.sdb{border:1.5px solid var(--c);border-radius:10px;padding:8px 10px;background:var(--bg)}'
+       '.sdb>i{display:inline-block;font-style:normal;background:var(--c);color:#fff;font-size:12.5px;font-weight:700;border-radius:999px;padding:1px 9px;margin-bottom:4px}'
+       '.sdb>p{margin:0;font-size:15px;line-height:1.45}.sda{text-align:center;color:var(--mute);font-size:18px;line-height:1;margin:3px 0}</style>')
+
+
 def box(icon_lab, txt, col):
-    return (f'<div style="border:1.5px solid {col};border-radius:10px;padding:8px 10px;background:var(--bg)">'
-            f'<span style="display:inline-block;background:{col};color:#fff;font-size:12.5px;font-weight:700;border-radius:999px;padding:1px 9px;margin-bottom:4px">{icon_lab}</span>'
-            f'<div style="font-size:15px;line-height:1.45">{e(txt)}</div></div>')
+    return f'<div class="sdb" style="--c:{col}"><i>{icon_lab}</i><p>{e(txt)}</p></div>'
+
+
+def strip_sodo(h7):
+    """Bỏ khối sơ đồ cũ (đếm thẻ div lồng nhau) để dựng lại theo mẫu gọn."""
+    k = h7.find('<div data-sodo="1"')
+    if k < 0:
+        return h7
+    i, depth = k, 0
+    for m in re.finditer(r"<div\b|</div>", h7[k:]):
+        depth += 1 if m.group(0) == "<div" else -1
+        if depth == 0:
+            return h7[:k] + h7[k + m.end():]
+    return h7
 
 
 def so_do(t):
@@ -47,6 +64,8 @@ def so_do(t):
     g = goc_re(t[7])
     if g:
         parts.append(box("🔍 Gốc rễ", g, "#7b2cbf"))
+    elif t[2]:
+        parts.append(box("🎯 Bản chất", gist(t[2]), "#7b2cbf"))
     note = t[5] or ""
     if note.startswith("Sai lầm hay gặp:"):
         sai = note.split(":", 1)[1].strip()
@@ -62,9 +81,8 @@ def so_do(t):
         parts.append(box("💡 Vì sao hiệu quả", gist(t[4]), "#1d6fb8"))
     if len(parts) < 3:
         return ""
-    arrow = '<div style="text-align:center;color:var(--mute);font-size:18px;line-height:1;margin:3px 0">▼</div>'
-    return ('<div data-sodo="1" style="border:1px solid var(--line);border-radius:12px;padding:12px 12px 10px;background:var(--card)">'
-            '<div style="font-weight:800;margin-bottom:8px">🧭 Sơ đồ 1 phút – nhìn ra bản chất</div>' + arrow.join(parts) + "</div>")
+    arrow = '<div class="sda">▼</div>'
+    return '<div data-sodo="1" class="sd"><b>🧭 Sơ đồ 1 phút – nhìn ra bản chất</b>' + arrow.join(parts) + "</div>"
 
 
 def main():
@@ -73,7 +91,9 @@ def main():
     T, end = json.JSONDecoder().raw_decode(h[a:])
     n = 0
     for t in T:
-        if t[0] in CATS and "🖼️" not in t[7] and "data-sodo" not in t[7]:
+        if "data-sodo" in t[7]:
+            t[7] = strip_sodo(t[7])
+        if (CATS is None or t[0] in CATS) and "🖼️" not in t[7]:
             sd = so_do(t)
             if not sd:
                 continue
@@ -81,6 +101,8 @@ def main():
             t[7] = t[7][:k] + sd + t[7][k:]
             n += 1
     h = h[:a] + json.dumps(T, ensure_ascii=False).replace("];", "] ;") + h[a + end:]
+    if 'id="sodo-css"' not in h:
+        h = h.replace("</head>", CSS + "</head>", 1)
     INDEX.write_text(h, encoding="utf-8")
     print("Thêm sơ đồ cho", n, "mẹo trong", CATS)
 
