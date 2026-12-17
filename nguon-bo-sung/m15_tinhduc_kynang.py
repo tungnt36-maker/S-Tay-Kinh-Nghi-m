@@ -52,6 +52,45 @@ KIEM = bang("🔬 Kiểm nghiệm 59 video: ý nào đúng, ý nào phóng đạ
     ["Thủ dâm vội vàng lâu năm tạo 'đường mòn' xuất nhanh", "✅ Có lý", "Thói quen vội, lén lút có thể củng cố phản xạ nhanh; sửa bằng luyện tập chậm có ý thức, không cần cấm tuyệt đối."],
 ], "Kết luận: phần kỹ thuật cốt lõi đúng (thang 10 điểm, dừng – tiếp, thở, giảm ma sát, tâm lý). Các con số cam kết và lời hứa nhanh là quảng cáo khoá học – bỏ qua.")
 
+def tamgiac():
+    """Tam giác đều thở bụng: 3 cạnh bằng nhau = hít – giữ – thở ra cùng số đếm."""
+    return ('<div style="border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--card)">'
+            '<div style="font-weight:700;margin-bottom:6px">🔺 Tam giác đều: 3 cạnh bằng nhau – hít, giữ, thở ra cùng một số đếm</div>'
+            '<svg viewBox="0 0 360 250" style="width:100%;max-width:420px;display:block;margin:auto" font-family="sans-serif">'
+            '<polygon points="180,22 330,222 30,222" fill="#0f766e14" stroke="#0f766e" stroke-width="4" stroke-linejoin="round"/>'
+            '<circle cx="180" cy="22" r="7" fill="#0f766e"/><circle cx="330" cy="222" r="7" fill="#e0a100"/><circle cx="30" cy="222" r="7" fill="#1d6fb8"/>'
+            '<text x="62" y="110" font-size="15" font-weight="700" fill="#1d6fb8" transform="rotate(-53 92 122)">① Hít bụng 1-2-3-4 ↗</text>'
+            '<text x="214" y="96" font-size="15" font-weight="700" fill="#0f766e" transform="rotate(53 250 122)">② Giữ nhẹ 1-2-3-4 ↘</text>'
+            '<text x="180" y="244" font-size="15" font-weight="700" fill="#e0a100" text-anchor="middle">③ Thở ra, thả lỏng 1-2-3-4 ←</text>'
+            '<text x="180" y="150" font-size="13" fill="var(--mute)" text-anchor="middle">bụng phồng khi hít</text>'
+            '<text x="180" y="170" font-size="13" fill="var(--mute)" text-anchor="middle">ngực gần như đứng yên</text>'
+            '</svg><div style="font-size:13.5px;color:var(--mute);margin-top:4px">Đi hết 3 cạnh là 1 vòng (12 giây với nhịp 4). Người bệnh tim, phổi, huyết áp cao: bỏ cạnh “giữ”, chỉ hít – thở ra chậm.</div></div>')
+
+
+B51 = dict(cat=C, sub=S, kind="tool", vn_t=VN,
+ t="Bài 5.1 – Luyện thở bụng tam giác đều 4 tuần: kỹ năng hạ hưng phấn để lâu ra – tập lúc bình thường thì lúc cần mới dùng được",
+ c="Thở tam giác đều là thở bằng bụng theo 3 nhịp bằng nhau: **hít vào 4 – giữ nhẹ 4 – thở ra 4**, như đi vòng quanh một tam giác có 3 cạnh bằng nhau. Bản chất: hưng phấn tăng nhanh khi hệ thần kinh 'chiến đấu' bật lên – tim nhanh, thở gấp bằng ngực, cơ bụng và sàn chậu gồng. Thở bụng chậm, đều là cách duy nhất mình chủ động kéo hệ đó xuống, đồng thời đưa sự chú ý về hơi thở nên tín hiệu kích thích lên não bớt dồn dập. Điểm mấu chốt nhiều người bỏ qua: **kỹ năng này phải tập lúc bình thường đến mức thành phản xạ** – lúc hưng phấn đã lên 6–7 thì không ai nhớ nổi cách đếm nếu chưa tập.",
+ raw=[tamgiac()],
+ vis=dict(tl=[("Tuần 1 – Học thở bụng", "nằm ngửa, 1 tay trên ngực, 1 tay trên bụng; hít thì tay bụng nâng, tay ngực gần như yên. Tam giác 3-3-3, 5 phút sáng + 5 phút tối"),
+              ("Tuần 2 – Kéo dài nhịp", "ngồi thẳng, tam giác 4-4-4; khi thở ra chủ động thả lỏng bụng dưới và vùng sàn chậu (ngược với co Kegel)"),
+              ("Tuần 3 – Thở khi có kích thích nhẹ", "lúc luyện tập một mình (bài 8): giữ tam giác 4-4-4 từ đầu; khi thấy lên mức 5 thì kéo thành 5-5-5 hoặc thở ra dài 6–8"),
+              ("Tuần 4 – Dùng thật", "trước khi gần gũi 10 vòng; trong khi giữ thở bụng làm nền; mức 5 chuyển sang tam giác chậm, kết hợp giảm nhịp (bài 3)")], tl_t="🗓️ Lộ trình 4 tuần",
+          wl=(["Thở bằng bụng, vai và ngực yên", "Ba nhịp bằng nhau, đều đặn", "Thở ra thả lỏng bụng dưới, sàn chậu", "Bắt đầu thở chậm từ mức 4–5"], ["Thở gấp, nông bằng ngực", "Giữ hơi gồng bụng, nghiến răng", "Co cứng cơ sàn chậu suốt lúc thở", "Chờ đến mức 8 mới nhớ ra thở"]), wl_t="⚖️ Thở đúng – thở sai"),
+ kn="Thở bụng (thở cơ hoành): cơ hoành hạ xuống khi hít nên bụng phồng ra, phổi nở hết phần dưới. 'Tam giác đều' chỉ là cách đếm giúp nhịp chậm và đều – khoảng 5 nhịp thở mỗi phút với nhịp 4, gần mức chậm mà nghiên cứu cho thấy giúp tim và thần kinh dịu nhất.",
+ co="Thở chậm bằng bụng kích hoạt dây thần kinh phế vị → nhịp tim chậm lại, cơ thể chuyển sang trạng thái thư giãn – trạng thái giữ được cương cứng nhưng làm chậm phản xạ phóng tinh. Thở ra thả lỏng vùng bụng dưới và sàn chậu cũng gỡ bớt sức căng đang 'đẩy' tới ngưỡng. Nhịp đếm đều chiếm một phần sự chú ý, giảm cảm giác bị cuốn đi.",
+ pha=["Tìm chỗ yên tĩnh, nằm ngửa, đặt 1 tay lên ngực, 1 tay lên bụng.", "Hít bằng mũi đếm 1-2-3-4, để tay bụng nâng lên, tay ngực gần như yên.", "Giữ nhẹ đếm 1-2-3-4 – không gồng bụng, không nín cứng cổ họng.", "Thở ra bằng mũi hoặc miệng hơi chúm đếm 1-2-3-4, thả lỏng bụng dưới và vùng sàn chậu.", "Lặp 10 vòng (khoảng 2 phút), ngày 2 lần, theo lộ trình 4 tuần.", "Khi đã quen: luyện kèm kích thích một mình, rồi mới dùng khi gần gũi."],
+ mau=[("Câu tự nhủ khi lên mức 5", "Hít bụng… giữ… thở ra, thả lỏng bụng dưới… chậm lại."), ("Rủ vợ thở cùng", "Mình nằm thở chậm cùng nhau vài phút đã nhé, anh thích lúc hai đứa thả lỏng thế này.")],
+ cc="(Minh họa) Anh Hùng đọc về thở tam giác nhưng chỉ nhớ đến lúc đã gần ngưỡng – không kịp. Anh tập lại từ đầu: mỗi tối trước khi ngủ 10 vòng 4-4-4 trên giường, tay đặt trên bụng. Sang tuần 3 anh luyện cùng thang 10 điểm, tuần 4 mới dùng khi gần gũi. Lần này thở bụng đã thành phản xạ: thấy mức 5 là tự chậm lại, thời gian dài hơn rõ và anh không còn căng thẳng chờ 'lại nhanh'.",
+ vd="Bảng tự theo dõi mỗi ngày: số phút tập, thở bụng đúng chưa (tay ngực có yên không), nhịp dùng được (3-3-3 / 4-4-4 / 5-5-5), có chóng mặt không. Sau 4 tuần nhìn lại tiến bộ.",
+ vn=["**Thở cùng nhau trước khi bắt đầu** vừa hạ lo âu cho mình vừa là cách gần gũi với vợ.", "**Kết hợp với bài 2–3:** thở là tầng phanh thứ nhất; nếu vẫn lên mức 6 thì giảm nhịp, mức 7 thì dừng hẳn."],
+ bay=["Chỉ đọc mà không tập hằng ngày.", "Giữ hơi quá lâu hoặc gồng bụng khi giữ.", "Kỳ vọng thở một mình giải quyết hết."],
+ pb=["Chóng mặt, tê tay: bỏ phần giữ, thở chậm bình thường, tập ngắn hơn.", "Người bệnh tim, phổi, huyết áp cao, đang mang thai (với vợ cùng tập): không giữ hơi.", "Nếu thời gian rất ngắn kéo dài hoặc kèm đau, khó cương: gặp bác sĩ nam học (bài 11)."],
+ ad=["Tập 10 vòng thở bụng tam giác 4-4-4, ngày 2 lần.", "Kiểm tra bằng 2 tay: bụng phồng, ngực yên.", "Thở ra thì thả lỏng bụng dưới và sàn chậu.", "Theo lộ trình 4 tuần trước khi dùng thật."],
+ vs="Hơi thở là nút duy nhất mình chủ động hạ được hệ thần kinh đang đẩy nhanh phản xạ; tập đều lúc bình thường thì lúc cần nó tự bật ra.",
+ sl="chỉ nhớ thở khi đã quá muộn; thở ngực gấp; giữ hơi gồng cứng; không tập trước.",
+ ng=NG + "; Zaccaro và cộng sự 2018 – thở chậm và hệ thần kinh tự chủ; Russo và cộng sự 2017 – sinh lý thở chậm")
+
+
 ENTRIES = [
 dict(cat=C, sub=S, kind="map", vn_t=VN,
  t="Bản đồ: kéo dài thời gian và làm bạn đời hạnh phúc – 4 trụ: phản xạ não, độ nhạy cảm, tâm lý, thể lực",
@@ -176,6 +215,7 @@ dict(cat=C, sub=S, kind="tool", vn_t=VN,
  sl="nín thở, gồng cứng; chỉ nhớ thở khi đã quá muộn; giữ hơi đến chóng mặt.",
  ng=NG + "; Zaccaro và cộng sự 2018 (thở chậm và hệ thần kinh)"),
 
+B51,
 dict(cat=C, sub=S, kind="tool", vn_t=VN,
  t="Bài 6 – Giảm ma sát, chủ động nhịp và tư thế an toàn: đủ bôi trơn, bao vừa cỡ, nhịp nhẹ – đổi nhịp, tránh gãy dương vật",
  c="Độ nhạy cảm phụ thuộc nhiều vào ma sát và tốc độ kích thích. Các video gợi ý: để bạn đời được dạo đầu đủ (đủ ẩm tự nhiên) và dùng thêm chất bôi trơn; đeo bao cao su **đúng cỡ** (không quá chật); nhịp nhẹ, nông, đổi nhịp (kiểu 3 nhịp nhanh – 2 chậm – 1 nghỉ); chọn tư thế mà mình **chủ động được nhịp**. Có một cảnh báo đúng: tư thế người nữ ở trên với chuyển động mạnh, bất ngờ là tư thế hay gặp trong các ca **gãy dương vật** – cấp cứu ngoại khoa.",
