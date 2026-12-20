@@ -79,5 +79,6 @@ Thấy mẹo sai hoặc muốn bổ sung, hãy mở Issue hoặc gửi Pull Requ
 - `tien_ich.py` (chạy CUỐI): JS mở mẹo theo tên, khung "🔗 Đọc tiếp" cho 6 cụm chủ đề trùng ý, cập nhật nguồn pháp lý (Luật BVDLCN 2025; luật BĐS sửa đổi hiệu lực 1/7/2027), gỡ thẻ SEO cũ; báo liên kết hỏng.
 - `fix/seo.py` (trong push.sh): chỉ còn việc bỏ tên ở nhà của con khỏi bản công khai (đã bỏ SEO cho GitHub theo yêu cầu).
 - `m17_ai_seo.py`: 9 bài '⑧ AI làm SEO web' trong mục Dùng AI (ví dụ chungkhoanso.com.vn).
+- `m19_ai_dat_cau_hoi.py`: 5 bài '⑩ Tư duy đặt câu hỏi cho AI' trong mục Dùng AI – key "Đặt mục tiêu → nhờ AI chấm điểm → hỏi cách tối ưu → làm → đo bằng số liệu thật → chấm lại", 7 câu hỏi làm SEO web từ số 0, bộ chấm điểm cố định, phân tích đối thủ không sao chép, câu chuyện SEO chungkhoanso.com.vn. Làm SEO web mới: đưa nguyên tài liệu tóm tắt SEO cho AI đọc, hoặc viết lại cho dễ hiểu.
 
 Thứ tự pipeline: build_bosung → build_banhang → build_thuonghieu → lam_day → sua_nho → so_do_1_phut → tien_ich.
