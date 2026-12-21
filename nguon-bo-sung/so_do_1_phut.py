@@ -91,13 +91,21 @@ def main():
     T, end = json.JSONDecoder().raw_decode(h[a:])
     n = 0
     for t in T:
+        cu = -1  # vị trí khối sơ đồ cũ: dựng lại đúng chỗ cũ để chạy lại không xê dịch
         if "data-sodo" in t[7]:
+            cu = t[7].find('<div data-sodo="1"')
             t[7] = strip_sodo(t[7])
         if (CATS is None or t[0] in CATS) and "🖼️" not in t[7]:
             sd = so_do(t)
             if not sd:
                 continue
-            k = t[7].find(">") + 1  # sau thẻ div bọc ngoài
+            if cu >= 0:
+                k = cu
+            elif t[7].lstrip().startswith("<svg"):
+                # Bài mở đầu bằng hình (ví dụ tháp Maslow): chèn ngay SAU hình, không chèn vào giữa thẻ svg.
+                k = t[7].find("</svg>") + len("</svg>")
+            else:
+                k = t[7].find(">") + 1  # sau thẻ div bọc ngoài
             t[7] = t[7][:k] + sd + t[7][k:]
             n += 1
     h = h[:a] + json.dumps(T, ensure_ascii=False).replace("];", "] ;") + h[a + end:]
