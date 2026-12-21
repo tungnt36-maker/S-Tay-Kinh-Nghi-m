@@ -1,0 +1,84 @@
+# -*- coding: utf-8 -*-
+# Vấn đề thường gặp (vande): phần "Kỹ năng" – được người khác tin mình giỏi, kể chuyện vòng vo,
+# vì sao người bị bạo hành khó rời đi, phễu khách hàng & niềm tin. Đặt cuối mục Vấn đề thường gặp.
+C = "vande"
+S = "Kỹ năng"
+
+ENTRIES = [
+dict(cat=C, sub=S, t="Bản đồ: 4 cơ chế đằng sau chuyện 'giỏi không bằng được nghĩ là giỏi', nói vòng vo, bị kìm kẹp và bán được hàng",
+ c="Ghi chép gốc: 'mình giỏi không bằng người khác nghĩ mình giỏi'; 'trước khi làm phải tự ám thị'; 'có người nói chuyện từ A sang B, B sang C rồi quay ngược lại, rất lòng vòng mà người ta vẫn nghe'; 'thằng đánh vợ mà sao vợ không bỏ về?'; 'muốn nhiều khách thì người ta phải biết đến mình, tin mình từ cách ăn mặc, ăn nói'. Câu chữ nhảy cóc nhưng chạm đúng 4 chuyện có thật trong tâm lý học: **tín hiệu và tự ám thị**, **kể chuyện giữ chân người nghe**, **thao túng và kìm kẹp trong bạo lực gia đình**, **phễu khách hàng và niềm tin**. Cả 4 cùng một gốc: con người phản ứng với điều mình **cảm nhận** trước khi kiểm chứng điều **có thật**. Biết cơ chế để dùng cho đúng – và để không bị người khác dùng lên mình.",
+ ad=["Đọc bảng tóm tắt bên dưới: mỗi cơ chế có tác dụng gì, giới hạn ở đâu.", "Tự hỏi: mình đang mạnh ở 'được nhìn thấy' hay ở 'làm thật'? Bên nào đang thiếu?", "Đọc lần lượt 4 bài trong nhóm Kỹ năng: mỗi cơ chế một bài.", "Với mỗi cơ chế, ghi 1 việc sẽ áp dụng và 1 dấu hiệu cần cảnh giác khi người khác dùng nó với mình."],
+ vs="Ấn tượng mở cửa, năng lực giữ cửa. Người chỉ có ấn tượng sẽ bị lộ; người chỉ có năng lực mà không ai biết thì cửa không bao giờ mở.",
+ sl="chỉ lo đánh bóng mà bỏ thực lực; hoặc ngược lại, giỏi thật nhưng coi việc trình bày, xây hình ảnh là 'màu mè'; nhầm thao túng với 'khéo léo'.",
+ ng="Ghi chép riêng của người viết sổ tay; đối chiếu: Robert Cialdini – Influence (bằng chứng xã hội, uy tín); Daniel Kahneman – Tư duy nhanh và chậm (ấn tượng đầu, hiệu ứng hào quang); Lenore Walker – The Battered Woman (chu kỳ bạo lực, 1979); mô hình phễu AIDA trong marketing",
+ nn="Bộ não không đủ thời gian kiểm chứng mọi người, mọi lời nói, nên dùng lối tắt: trông chỉn chu thì chắc giỏi, nhiều người nghe thì chắc đúng, câu chuyện hấp dẫn thì chắc thật. Lối tắt này giúp sống nhanh hơn – nhưng cũng là chỗ người khác có thể lợi dụng.",
+ cc="(Minh họa) Hai môi giới cùng chuyên môn. Một người ăn mặc gọn gàng, mỗi ngày đăng một nhận định ngắn, nói chậm, rõ, dám nói 'chỗ này tôi chưa chắc'. Người kia giỏi hơn một chút nhưng chưa từng xuất hiện ở đâu, gặp khách thì nói lan man. Sau một năm, người thứ nhất có gấp mấy lần khách. Nhưng đến năm thứ ba, chỉ những ai vừa được biết đến vừa giữ đúng lời hứa mới còn giữ được khách.",
+ vis=dict(tb=dict(t="📋 Bảng tóm tắt nhanh", h=["Cơ chế", "Tác dụng chính", "Rủi ro / Giới hạn"], r=[
+     ["Tín hiệu & tự ám thị", "dễ tạo ấn tượng đầu, giảm ngại ngùng khi bắt đầu", "dễ bị lộ nếu thiếu năng lực thật"],
+     ["Kể chuyện vòng vo, cài cắm", "giữ chân người xem, tạo cao trào", "mất uy tín ở chỗ cần sự rõ ràng"],
+     ["Thao túng, kìm kẹp (bạo lực gia đình)", "kẻ bạo hành giữ được nạn nhân ở lại", "gây hại thật, có thể nguy hiểm tính mạng – cần nhận diện để thoát, không phải để học theo"],
+     ["Phễu & niềm tin (ăn nói, hình ảnh)", "tăng độ phủ và tỷ lệ chốt ban đầu", "khách bỏ đi nhanh nếu lời nói vượt quá giá trị thật"]],
+     note="Cùng một gốc: người ta phản ứng với tín hiệu trước, kiểm chứng sau."),
+     ch=[("Tín hiệu", "hình thức, cách nói, sự tự tin"), ("Ấn tượng", "người khác 'mở cửa' cho mình"), ("Kiểm chứng", "họ dùng thử, nghe tiếp, so sánh"), ("Giữ hay mất", "năng lực thật quyết định ở lại hay rời đi")], ch_t="🔗 Từ ấn tượng đến niềm tin")),
+
+dict(cat=C, sub=S, t="'Giỏi không bằng người khác nghĩ mình giỏi': tín hiệu, tự ám thị – và giới hạn của chúng",
+ c="Đúng một nửa. Thị trường – công việc, tình cảm hay bán hàng – **phản ứng với tín hiệu trước khi kiểm chứng bản chất**. Cách đóng gói, thái độ tự tin, cách trình bày tạo ra 'độ mở cửa' ban đầu: được mời họp, được khách nghe tiếp, được giao việc thử. Còn **tự ám thị** (mường tượng và lặp lại kịch bản trong đầu trước khi làm – người Mỹ hay gọi là tập dượt tinh thần) giúp giảm lo âu và giữ nhịp nói. Nhưng cả hai chỉ hiệu quả khi đi kèm **thực lực tối thiểu**; thiếu thực lực thì tự ám thị thành ảo tưởng, và tín hiệu đẹp chỉ làm cú ngã đau hơn.",
+ ad=["Chọn 3 tín hiệu dễ sửa nhất: trang phục gọn, giọng nói chậm và rõ, câu mở đầu chuẩn bị sẵn.", "Trước buổi gặp quan trọng, nhắm mắt 2 phút tập dượt: mình bước vào, nói câu đầu, khách hỏi câu khó nhất, mình trả lời.", "Viết ra 3 điều mình làm thật sự tốt có bằng chứng (số liệu, khách hài lòng) – dùng chúng làm tín hiệu, không bịa thêm.", "Mỗi tuần dành thời gian nâng năng lực thật ít nhất bằng thời gian đánh bóng hình ảnh.", "Dám nói 'chỗ này tôi chưa chắc, tôi kiểm tra lại' – sự trung thực cũng là tín hiệu uy tín."],
+ vs="Người khác chỉ thấy được tín hiệu, không thấy được năng lực bên trong; tập dượt trước làm não quen tình huống nên bớt căng thẳng. Nhưng lâu dài, kết quả thật sẽ xác nhận hoặc bóc mẽ mọi tín hiệu.",
+ sl="tin rằng chỉ cần 'diễn' là đủ; tự ám thị thay cho chuẩn bị; nói quá khả năng rồi không giữ được lời.",
+ ng="Ghi chép riêng; đối chiếu: Kahneman – hiệu ứng hào quang; Erving Goffman – The Presentation of Self in Everyday Life; nghiên cứu về tập dượt tinh thần (mental rehearsal) trong thể thao và nói trước công chúng",
+ nn="Người đối diện không có cách nào nhìn vào đầu mình để biết mình giỏi đến đâu, nên họ đoán qua những gì thấy được. Người giỏi mà ngại thể hiện thường thua người kém hơn nhưng tự tin – ít nhất là ở vòng đầu.",
+ cc="(Minh họa) Chị Lan lần đầu thuyết trình trước ban giám đốc. Đêm trước, chị không học thuộc slide mà tập dượt: hình dung mình đứng lên, nói câu mở đầu, bị hỏi câu khó nhất. Hôm sau chị nói chắc, chậm, đúng giờ. Nhưng điều giữ được dự án là bảng số liệu chị chuẩn bị kỹ – vì câu hỏi thứ hai của giám đốc là 'số này lấy ở đâu?'.",
+ vis=dict(tb=dict(t="⚖️ Tín hiệu và thực lực", h=["", "Tín hiệu tốt", "Tín hiệu kém"], r=[
+     ["Thực lực tốt", "được mở cửa và giữ được – lý tưởng", "giỏi nhưng ít người biết – phí"],
+     ["Thực lực kém", "được mở cửa rồi bị lộ – mất uy tín", "không ai biết, không ai cần"]], note="Đi từ ô 'giỏi nhưng ít người biết' sang ô lý tưởng bằng cách sửa tín hiệu; không có đường tắt từ ô 'bị lộ'."),
+     ch=[("Chuẩn bị thật", "số liệu, bằng chứng, nội dung"), ("Tập dượt", "mường tượng tình huống, câu hỏi khó"), ("Tín hiệu", "trang phục, giọng nói, sự tự tin"), ("Kiểm chứng", "kết quả thật giữ uy tín")], ch_t="🔄 Làm theo thứ tự")),
+
+dict(cat=C, sub=S, t="Kiểu nói 'A sang B, B sang C rồi vòng về A': vì sao người ta vẫn nghe, và khi nào nó phản tác dụng",
+ c="Nhiều người livestream, kể chuyện đời rất lòng vòng: đang nói A thì rẽ sang B, từ B móc sang C, rồi quay ngược lại – không đi thẳng vào vấn đề, vậy mà người nghe vẫn ngồi đến cuối. Lý do: lối đi đường vòng tạo cảm giác **bí mật, kịch tính**, và mỗi lần rẽ là một 'vòng mở' chưa khép – não không chịu bỏ dở một câu chuyện chưa có kết, nên người nghe **sợ bỏ lỡ** cái móc nối tiếp theo. Điểm yếu: luận điểm bị loãng, cảm xúc mạnh hơn sự thật, người nghe nhớ không khí mà không nhớ nội dung. Trong công việc chuyên môn, đàm phán nghiêm túc, báo cáo cho cấp trên, kiểu nói này thường **phản tác dụng**.",
+ ad=["Phân biệt bối cảnh: giải trí, kể chuyện, xây kênh → được dùng vòng mở; báo cáo, đàm phán, tư vấn tiền bạc → nói thẳng kết luận trước.", "Nếu dùng vòng mở: tối đa 1–2 vòng, và phải khép lại đúng lời hứa ở đầu (đã hứa tiết lộ thì phải tiết lộ).", "Khi nghe người khác nói vòng vo: ghi ra giấy 'rốt cuộc họ khẳng định điều gì? bằng chứng là gì?'.", "Tự kiểm tra bài nói của mình: nếu tóm lại không được trong 1 câu, nghĩa là đang lan man chứ không phải đang cài cắm.", "Video ngắn: câu hỏi gây tò mò ở đầu, trả lời rõ ở cuối – vừa giữ chân vừa giữ uy tín."],
+ vs="Một câu chuyện còn bỏ ngỏ tạo cảm giác 'chưa xong' khiến người ta muốn nghe tiếp. Nhưng sự chú ý không phải là niềm tin: người nghe ở lại vì tò mò, còn họ tin vì nội dung rõ ràng và đúng.",
+ sl="nhầm 'giữ chân được' với 'thuyết phục được'; dùng vòng vo trong bối cảnh cần rõ ràng; mở nhiều vòng mà không khép, để người nghe thấy bị dắt mũi.",
+ ng="Ghi chép riêng; đối chiếu: hiệu ứng Zeigarnik (việc dở dang được nhớ lâu hơn); kỹ thuật 'open loop' trong kể chuyện và viết quảng cáo; nguyên tắc 'kết luận trước' (Barbara Minto – The Pyramid Principle)",
+ nn="Người nghe livestream không có nhiệm vụ phải ra quyết định, họ đến để giải trí và cảm xúc – nên đường vòng hợp với họ. Người nghe báo cáo, khách hàng tư vấn thì cần ra quyết định – đường vòng làm họ mệt và nghi ngờ.",
+ cc="(Minh họa) Anh Tuấn làm video về chứng khoán theo kiểu kể chuyện vòng vèo, lượt xem cao nhưng khách mở tài khoản ít. Anh đổi cách: mỗi video mở bằng một câu hỏi gây tò mò, giữa video phân tích rõ 2–3 ý, cuối video trả lời thẳng. Lượt xem giảm một chút nhưng người để lại bình luận hỏi thật nhiều hơn hẳn.",
+ vis=dict(tb=dict(t="🎯 Khi nào nói vòng, khi nào nói thẳng", h=["Bối cảnh", "Nên", "Vì sao"], r=[
+     ["Livestream, kể chuyện giải trí", "được dùng vòng mở, cài cắm", "người nghe cần cảm xúc, tò mò"],
+     ["Video ngắn phân tích", "câu hỏi mở đầu, trả lời rõ ở cuối", "vừa giữ chân vừa giữ uy tín"],
+     ["Báo cáo cấp trên, họp", "kết luận trước, lý do sau", "người nghe cần quyết định nhanh"],
+     ["Đàm phán, tư vấn tiền bạc", "nói thẳng, có số liệu", "vòng vo làm khách nghi ngờ"]]),
+     ch=[("Mở vòng", "đặt câu hỏi, hé một bí mật"), ("Rẽ nhánh", "câu chuyện phụ, cao trào"), ("Khép vòng", "trả lời đúng điều đã hứa"), ("Kết luận", "1 câu người nghe mang về")], ch_t="🔗 Kể chuyện giữ chân mà không mất uy tín")),
+
+dict(cat=C, sub=S, t="'Bị đánh mà sao vợ không bỏ về?': không phải 'kỹ năng thủ thỉ' mà là thao túng và kìm kẹp",
+ c="Câu hỏi hay gặp: người chồng đánh vợ mà sao vợ không bỏ đi, chắc anh ta 'khéo thủ thỉ'? Bản chất không phải là khéo miệng, mà thường là **chu kỳ bạo lực và kiểm soát tâm lý**: căng thẳng tích tụ → bùng nổ bạo lực → xin lỗi, dỗ dành, hứa hẹn ('tuần trăng mật') → lại căng thẳng. Lời ngọt ở giai đoạn dỗ dành là một phần của vòng kìm kẹp, không phải dấu hiệu thay đổi. Người bị bạo hành ở lại vì: bị **cô lập** khỏi gia đình, bạn bè; **lệ thuộc** tài chính hoặc vì con cái; **sợ bị trả thù** – thực tế lúc nạn nhân cố rời đi thường là lúc nguy hiểm nhất; và **lòng tự trọng bị bào mòn** dần qua đổ lỗi qua lại ('tại em nên anh mới thế').",
+ ad=["Nhận diện dấu hiệu: bị kiểm soát tiền, điện thoại, bạn bè; bị đổ lỗi cho hành vi của người kia; sợ phản ứng của người kia mỗi ngày.", "Nếu là người thân, bạn bè: đừng hỏi 'sao không bỏ đi?' – hãy nói 'mình tin bạn, mình ở đây khi bạn cần', giữ liên lạc đều đặn.", "Lập kế hoạch an toàn trước khi rời đi: giấy tờ tùy thân, ít tiền riêng, một nơi tạm lánh, một người tin cậy biết kế hoạch.", "Gọi Tổng đài quốc gia về phòng, chống bạo lực gia đình 117 (24/7) để được tư vấn, hỗ trợ.", "Khi đang nguy hiểm: gọi ngay 113 (công an)."],
+ vs="Bạo lực xen kẽ với dỗ dành tạo ra gắn bó rất khó cắt, vì nạn nhân luôn hy vọng vào 'người tốt' ở giai đoạn dỗ dành. Cộng thêm cô lập, lệ thuộc và sợ hãi, việc rời đi không còn là chuyện ý chí mà là chuyện an toàn – nên cần kế hoạch và hỗ trợ từ bên ngoài.",
+ sl="coi đây là 'kỹ năng giữ vợ' hay chuyện riêng nhà người ta; trách nạn nhân 'sao không bỏ đi'; khuyên 'nhịn cho êm cửa êm nhà'; tin rằng lời xin lỗi lần này là lần cuối.",
+ ng="Lenore Walker – The Battered Woman (1979), mô hình chu kỳ bạo lực; Luật Phòng, chống bạo lực gia đình 2022; Nghị định 76/2023/NĐ-CP; Tổng đài điện thoại quốc gia về phòng, chống bạo lực gia đình 117 – vận hành từ 8/9/2026 (Bộ VHTTDL)",
+ nn="Từ bên ngoài, người ta chỉ thấy cú đánh và nghĩ 'bỏ đi là xong'. Từ bên trong, nạn nhân sống trong chuỗi ngày bị cô lập, bị phụ thuộc, bị thuyết phục rằng lỗi tại mình – và còn sợ hậu quả nếu đi. Sự im lặng của xung quanh cũng giữ nạn nhân lại.",
+ cc="(Minh họa) Chị H. nhiều lần định về nhà mẹ đẻ, nhưng mỗi lần chồng lại quỳ xin lỗi, mua quà, hứa sửa. Anh ta giữ thẻ lương của chị, không cho chị gặp bạn cũ. Một người bạn không trách chị mà chỉ kiên nhẫn nhắn tin hỏi han mỗi tuần. Đến khi chị sẵn sàng, chính người bạn đó giúp chị cất giấy tờ, gọi tổng đài hỗ trợ và tìm chỗ tạm lánh.",
+ vis=dict(ch=[("Căng thẳng tích tụ", "cáu gắt, kiểm soát, nạn nhân dè chừng"), ("Bùng nổ", "đánh, chửi, đe dọa"), ("Dỗ dành, hứa hẹn", "xin lỗi, quà, 'anh sẽ thay đổi'"), ("Yên ả tạm thời", "nạn nhân hy vọng, rồi vòng lặp lại")], ch_t="🔁 Chu kỳ bạo lực – vì sao khó thoát",
+     tb=dict(t="🧷 Những sợi dây giữ nạn nhân ở lại", h=["Sợi dây", "Biểu hiện", "Cách gỡ"], r=[
+     ["Cô lập", "bị cấm gặp gia đình, bạn bè", "người thân giữ liên lạc đều, không phán xét"],
+     ["Lệ thuộc", "không có tiền riêng, lo cho con", "để dành khoản riêng, tìm hiểu hỗ trợ pháp lý về con và tài sản"],
+     ["Sợ trả thù", "bị đe dọa nếu bỏ đi", "kế hoạch an toàn, nơi tạm lánh, gọi 117 hoặc 113"],
+     ["Bào mòn tự trọng", "'tại em nên anh mới thế'", "nghe lại từ người tin cậy: bạo lực không bao giờ là lỗi của nạn nhân"]],
+     note="Tổng đài 117 hoạt động 24/7. Khi đang gặp nguy hiểm, gọi 113."))),
+
+dict(cat=C, sub=S, t="Muốn nhiều khách: người ta phải biết đến mình, nhớ đến mình, rồi tin mình – phễu khách hàng và tín hiệu niềm tin",
+ c="Ghi chép gốc: 'muốn nhiều khách hàng thì người ta phải biết đến mình, nhớ đến mình; phải có phễu; người ta tin mình từ cách ăn mặc, ăn nói, nói chuyện'. Kiểm nghiệm: **đúng về mặt marketing**. Người lạ không mua của người họ chưa biết – nên tầng đầu phễu là **được biết đến và được nhớ**. Tầng giữa là **niềm tin**, được xây từ tín hiệu: ngoại hình chỉn chu, cách ăn nói, sự nhất quán (nói và làm giống nhau qua thời gian), bằng chứng xã hội (khách cũ, người giới thiệu). Tầng cuối mới là **chốt**. Lưu ý để bền: nội dung giật gân hay vòng vo có thể kéo lượt xem và chốt nhanh ở một số nhóm khách, nhưng muốn giữ khách lâu thì sản phẩm phải đúng cam kết và mọi thứ phải minh bạch.",
+ ad=["Tầng 'biết đến': chọn 1–2 kênh và xuất hiện đều đặn (ví dụ mỗi ngày một video ngắn, mỗi tuần một bài viết).", "Tầng 'nhớ đến': giữ cố định tên gọi, hình ảnh, màu sắc, câu chào – để người xem nhận ra ngay.", "Tầng 'tin': chỉn chu hình thức, nói rõ ràng, dẫn nguồn, công khai cả lúc mình sai; xin phép khách cũ để chia sẻ phản hồi thật.", "Tầng 'chốt': lời mời hành động đơn giản, một bước (nhắn tin, để lại bình luận, đặt lịch).", "Sau 1 tháng đo từng tầng: bao nhiêu người xem → bao nhiêu người hỏi → bao nhiêu người thành khách; tầng nào rơi nhiều nhất thì sửa tầng đó.", "Không hứa vượt quá điều mình làm được – lời nói vượt giá trị thật là nguyên nhân số một khiến khách bỏ đi."],
+ vs="Mua hàng là đặt cược niềm tin vào người bán. Người mua cần biết mình tồn tại, nhớ được mình, rồi thấy đủ dấu hiệu đáng tin mới dám đặt cược. Còn việc khách quay lại hay giới thiệu người khác thì chỉ đến từ trải nghiệm thật sau khi mua.",
+ sl="chỉ lo kéo lượt xem mà không xây niềm tin; đổi phong cách liên tục khiến người xem không nhớ; hứa quá đà để chốt nhanh rồi mất khách; coi hình thức là 'màu mè' nên bỏ qua.",
+ ng="Ghi chép riêng; đối chiếu: mô hình phễu AIDA (chú ý – quan tâm – mong muốn – hành động); nguyên tắc 'Know – Like – Trust' trong marketing dịch vụ; Robert Cialdini – Influence (bằng chứng xã hội, uy tín, nhất quán)",
+ nn="Thị trường có quá nhiều người bán giống nhau, khách không đủ thời gian tìm hiểu từng người, nên họ chọn người họ đã biết và thấy đáng tin. Người làm tốt mà không ai biết sẽ thua người làm vừa đủ nhưng xuất hiện đều đặn và chỉn chu.",
+ cc="(Minh họa) Trong nghề môi giới, khách hiếm khi tìm đến chỉ vì một video hay. Họ thường xem vài chục video, thấy người làm kênh hôm nào cũng xuất hiện, nói có nguồn, nhận định sai thì nói lại – rồi mới nhắn tin hỏi. Người ở lại lâu là người thấy những gì được nói trên kênh khớp với những gì họ trải nghiệm khi làm việc thật.",
+ vis=dict(tb=dict(t="🔻 Phễu khách hàng – mỗi tầng cần gì", h=["Tầng", "Khách đang nghĩ", "Việc của mình", "Đo bằng"], r=[
+     ["1. Biết đến", "'người này là ai?'", "xuất hiện đều đặn trên 1–2 kênh", "lượt xem, lượt tiếp cận"],
+     ["2. Nhớ đến", "'à, cái người hay nói về…'", "hình ảnh, tên gọi, phong cách cố định", "người theo dõi, người xem lại"],
+     ["3. Tin", "'người này có đáng tin không?'", "chỉn chu, nói rõ, dẫn nguồn, bằng chứng thật", "bình luận hỏi thật, tin nhắn"],
+     ["4. Chốt", "'làm thế nào để bắt đầu?'", "lời mời một bước, đơn giản", "số khách mới"],
+     ["5. Giữ & giới thiệu", "'có đúng như đã nói không?'", "giữ cam kết, minh bạch", "khách quay lại, khách giới thiệu"]],
+     note="Tầng 1–2 kéo bằng nội dung; tầng 3–5 chỉ giữ được bằng sự thật."),
+     ch=[("Được biết", "xuất hiện đều"), ("Được nhớ", "nhận diện cố định"), ("Được tin", "tín hiệu + bằng chứng"), ("Được chọn", "lời mời rõ ràng"), ("Được giới thiệu", "giữ đúng cam kết")], ch_t="🔗 Từ người lạ thành khách trung thành")),
+]

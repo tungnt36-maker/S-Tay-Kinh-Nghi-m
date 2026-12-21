@@ -81,4 +81,6 @@ Thấy mẹo sai hoặc muốn bổ sung, hãy mở Issue hoặc gửi Pull Requ
 - `m17_ai_seo.py`: 9 bài '⑧ AI làm SEO web' trong mục Dùng AI (ví dụ chungkhoanso.com.vn).
 - `m19_ai_dat_cau_hoi.py`: 12 bài '⑩ Tư duy đặt câu hỏi cho AI' trong mục Dùng AI – key "Đặt mục tiêu → nhờ AI chấm điểm → hỏi cách tối ưu → làm → đo bằng số liệu thật → chấm lại", 7 câu hỏi làm SEO web từ số 0, bộ chấm điểm cố định, phân tích đối thủ không sao chép, câu chuyện SEO chungkhoanso.com.vn; làm phần mềm theo nhu cầu (VLC, OBS, IDM), tool dữ liệu tự chạy (sổ tay 300 mã), xử lý hàng loạt bằng AI, sổ tay – giáo án từ tài liệu, rà soát – chấm điểm – nâng cấp, bản đồ các sản phẩm trên GitHub, sổ tay chứng khoán từ tài liệu (checklist nghề, nêu bật, chấm điểm theo vai chuyên gia), bút vẽ màn hình ScreenPen. Làm SEO web mới: đưa nguyên tài liệu tóm tắt SEO cho AI đọc, hoặc viết lại cho dễ hiểu.
 
+- `m20_vande_ky_nang.py`: 5 bài nhóm 'Kỹ năng' cuối mục Vấn đề thường gặp (trước 'Học để hiểu bản chất') – tín hiệu & tự ám thị ('giỏi không bằng người khác nghĩ mình giỏi'), kể chuyện vòng vo giữ chân người nghe, vì sao người bị bạo hành khó rời đi (chu kỳ bạo lực, tổng đài 117), phễu khách hàng & tín hiệu niềm tin, kèm bảng tóm tắt.
+
 Thứ tự pipeline: build_bosung → build_banhang → build_thuonghieu → lam_day → sua_nho → so_do_1_phut → tien_ich.
