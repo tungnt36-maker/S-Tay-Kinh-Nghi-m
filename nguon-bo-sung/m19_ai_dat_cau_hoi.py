@@ -377,7 +377,7 @@ D(kind="tool",
 
 D(kind="tool",
  t="Bài 12 – Từ mẫu thô thành sản phẩm hoàn chỉnh: đưa video, bộ cài và hướng dẫn cho AI làm mẫu, rồi 6 bước chấm – sửa – nâng cấp – vượt đối thủ",
- c="Đừng đòi AI làm hoàn hảo ngay lần đầu. Hãy đưa một **mẫu tốt** (video, bộ cài, phần hướng dẫn), bảo nó làm bản tương tự, bắt nó **tự chấm điểm**, sửa điểm yếu, nâng lên mức chuyên gia, rồi so với đối thủ để nâng tiếp. Mình là giám đốc sản phẩm: chọn hướng, đặt tiêu chuẩn, quyết định khi nào đạt. AI là đội thợ. Khoảng 15 phút là có **bộ khung** của một sản phẩm nhỏ; bản đưa cho khách vẫn cần người thật dùng thử.",
+ c="Đừng đòi AI làm hoàn hảo ngay lần đầu. Hãy đưa một mẫu tốt (video, bộ cài, phần hướng dẫn), bảo nó làm bản tương tự, bắt nó tự chấm điểm, sửa điểm yếu, nâng lên mức chuyên gia, rồi so với đối thủ để nâng tiếp. Mình là giám đốc sản phẩm: chọn hướng, đặt tiêu chuẩn, quyết định khi nào đạt. AI là đội thợ. Khoảng 15 phút là có bộ khung của một sản phẩm nhỏ; bản đưa cho khách vẫn cần người thật dùng thử.",
  raw=[_bang("💬 Hỏi yếu – hỏi mạnh", ["Mục đích", "Hỏi yếu", "Hỏi mạnh"], [
      ["Giao việc", "Làm cho tôi phần mềm bán hàng", "Làm phần mềm bán hàng cho quán cà phê 1 thu ngân: gọi món, tính tiền, xem doanh thu ngày. Người mới phải bán được đơn đầu trong 2 phút"],
      ["Chấm điểm", "Cái này tốt chưa?", "Chấm từng tiêu chí trên thang 10, mỗi điểm trừ phải chỉ ra lỗi nằm ở đâu"],
