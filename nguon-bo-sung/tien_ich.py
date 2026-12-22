@@ -35,10 +35,12 @@ SEO = ('<!--seo--><meta name="description" content="Sổ tay mẹo vặt tiếng
 # Cụm chủ đề trùng ý: (tên cụm, [(mục, tiền tố tên hoặc ""), ...] là thành viên, [(nhãn, tiền tố tên mẹo đích), ...])
 CUM = [
  ("thở bụng & giọng nói",
-  [("kynang", "Giọng nói & thở bụng – bản chất"), ("kynang", "Thở bụng & giọng nói"), ("kynang", "Hơi thở"),
+  [("kynang", "Giọng nói & thở bụng – bản chất"), ("kynang", "Thở bụng & giọng nói"), ("kynang", "Nói hay & nhấn trọng âm"), ("kynang", "Hơi thở"),
    ("r_khachhang", "Giọng bụng & tự tin khi live"), ("r_khachhang", "Tâm lý & giọng khi live")],
-  [("Bản chất: giọng nói = hơi thở + cộng hưởng (11 bài)", "Giọng nói & thở bụng – bản chất · Bản đồ"),
-   ("Luyện chi tiết: 15 bài Thở bụng & giọng nói", "Thở bụng & giọng nói · "),
+  [("Học bằng hình: thở bụng và nói bằng hơi bụng (có video)", "Giọng nói & thở bụng – bản chất · Học bằng hình"),
+   ("Bản chất: giọng nói = hơi thở + cộng hưởng (12 bài)", "Giọng nói & thở bụng – bản chất · Bản đồ"),
+   ("Luyện thêm: thả lỏng, phát âm, nói lâu không mệt (5 bài)", "Thở bụng & giọng nói · "),
+   ("Nói hay & nhấn trọng âm (7 bài)", "Nói hay & nhấn trọng âm · "),
    ("Hơi thở hạ căng thẳng", "Hơi thở · "),
    ("Giọng bụng & tự tin khi livestream", "Giọng bụng & tự tin khi live · ")]),
  ("chăn gối",
