@@ -83,6 +83,7 @@ Thấy mẹo sai hoặc muốn bổ sung, hãy mở Issue hoặc gửi Pull Requ
 
 - `m20_vande_ky_nang.py`: 5 bài nhóm 'Kỹ năng' cuối mục Vấn đề thường gặp (trước 'Học để hiểu bản chất'), dựa trên sách bán chạy New York Times – công thức Kết quả = Năng lực thật × Được nhìn thấy và được tin + tủ sách; làm hình ảnh + giao tiếp (Blink, Show Your Work!, So Good They Can't Ignore You); Fake it till you make it (Atomic Habits, Presence, Bad Blood); kể chuyện vòng vo – khoảng trống tò mò (Made to Stick, Contagious); phễu & niềm tin (Contagious, Influence).
 - `m21_ai_video_tiktok.py`: 7 bài '⑪ Làm video TikTok bằng Claude' cuối mục Dùng AI – chọn chủ đề, câu hỏi đầu tiên (form để Claude tự nghĩ, bìa đồng nhất), hỏi lại từng tầng, ảnh thật, lời Vbee – ghép tiếng – hashtag, bộ 9 câu lệnh.
+- `m22_ai_skill_claude.py`: 5 bài '⑫ Skill của Claude' cuối mục Dùng AI – copy đối thủ, ba câu ép lên đẳng cấp (chuyên gia – sửa lỗi – nâng điểm), đội tác nhân, file SKILL.md mẫu.
 
 - `don_trung_giong.py`: xoá 14 bài thở bụng – giọng nói trùng ý (danh sách và bài thay thế ghi trong file), đánh lại số bài còn lại. Chỉ sửa chùm giọng nói thì chạy `python nguon-bo-sung/don_trung_giong.py --m12` rồi `tien_ich.py`, không cần chạy cả pipeline.
 - Video học bằng hình (`video/`): giọng đọc máy từ bộ dữ liệu VAIS-1000 (CC BY 4.0), phần mềm Piper.
