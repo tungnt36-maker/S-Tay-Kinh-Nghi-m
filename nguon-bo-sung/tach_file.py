@@ -55,7 +55,13 @@ def main():
             for f in CT.glob("*.json"):
                 if f.stem not in dung:
                     f.unlink()
-    INDEX.write_text(s[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + s[i + e:], encoding="utf-8")
+    x = s[:i] + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + s[i + e:]
+    # mã phiên bản: trang đang mở so với phien-ban.txt để biết có bản mới. Sửa index.html kiểu gì cũng phải chạy lại file này trước khi đăng
+    the = re.compile(r'(<meta name="phien-ban" content=")[^"]*(">)')
+    x = the.sub(r"\1\2", x, count=1)
+    pb = hashlib.sha256(x.encode("utf-8")).hexdigest()[:12]
+    INDEX.write_text(the.sub(rf"\g<1>{pb}\g<2>", x, count=1), encoding="utf-8")
+    (R / "phien-ban.txt").write_text(pb + "\n", encoding="utf-8")
     print("bài", len(d), "| index", INDEX.stat().st_size, "byte | file chi tiết", len(list(CT.glob("*.json"))) if CT.exists() else 0)
 
 

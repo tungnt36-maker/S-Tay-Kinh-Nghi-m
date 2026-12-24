@@ -97,3 +97,5 @@ Thấy mẹo sai hoặc muốn bổ sung, hãy mở Issue hoặc gửi Pull Requ
 - Video học bằng hình (`video/`): giọng đọc máy từ bộ dữ liệu VAIS-1000 (CC BY 4.0), phần mềm Piper.
 
 Thứ tự pipeline: build_bosung → don_trung_giong → build_banhang → build_thuonghieu → lam_day → sua_nho → so_do_1_phut → tien_ich.
+
+**Trước mỗi lần đăng** phải chạy `python3 nguon-bo-sung/tach_file.py --don`: bước này ghi mã phiên bản vào `phien-ban.txt` và `index.html`, nhờ đó điện thoại đang mở bản cũ mới biết để cập nhật.

@@ -3,7 +3,7 @@
 <head><meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sổ tay mẹo vặt</title>
+<meta name="phien-ban" content="b83ad53288ab"><title>Sổ tay mẹo vặt</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
@@ -446,8 +446,18 @@ function du(bao){var can=(window.CTDS||[]).map(function(k){return"chi-tiet/"+k+"
   .then(function(){return c.keys()}).then(function(ks){return Promise.all(ks.filter(function(q){return q.url.includes("/chi-tiet/")&&!can.some(function(u){return q.url.endsWith(u)})}).map(function(q){return c.delete(q)}))})})}
 function chk(){nho("./").then(function(h){if(!h)return;ok();du().catch(function(){b.disabled=false;b.textContent="📥 Lưu nốt để xem offline";m.textContent="Còn thiếu phần chi tiết, có mạng thì bấm để lưu nốt"})}).catch(function(){})}
 b.onclick=function(){b.disabled=true;m.textContent="Đang lưu…";du(function(p){m.textContent="Đang lưu… "+p+"%"}).then(function(){return caches.open(C)}).then(function(c){return fetch("./",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return c.put("./",r)}).then(function(){return Promise.all(["manifest.json","icon-192.png","icon-512.png"].map(function(u){return fetch(u).then(function(r){if(r.ok)return c.put(u,r)}).catch(function(){})}))})}).then(ok).catch(function(){b.disabled=false;b.textContent="📥 Lưu để xem offline";m.textContent="Chưa lưu được, kiểm tra mạng rồi thử lại"})};
-navigator.serviceWorker.addEventListener("message",function(e){if(!e.data||e.data.sotay!=="moi"||document.getElementById("cobanmoi"))return;
- var k=document.createElement("button");k.id="cobanmoi";k.type="button";k.textContent="🔄 Có bản mới – bấm để cập nhật";k.style.cssText="position:fixed;left:50%;top:64px;transform:translateX(-50%);z-index:99;background:#0f766e;color:#fff;border:0;border-radius:99px;padding:12px 18px;font:inherit;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.35);white-space:nowrap;cursor:pointer";k.onclick=function(){location.reload()};document.body.appendChild(k);setTimeout(function(){k.remove()},15000)});
+/* bản mới: so mã phiên bản lúc mở và mỗi lần quay lại app; chưa chạm gì thì tự đổi, đang đọc thì hiện nút */
+var PB=(document.querySelector('meta[name="phien-ban"]')||{}).content||"",cham=false,luc=0;
+["pointerdown","keydown","wheel","touchmove"].forEach(function(x){addEventListener(x,function(){cham=true},{passive:true,once:true})});
+if(/[?&]v=/.test(location.search))history.replaceState(history.state,"",location.pathname+location.hash);
+function doi(v){location.replace(location.pathname+"?v="+v+location.hash)}
+function hoi(){if(!PB||Date.now()-luc<1500)return;luc=Date.now();
+ fetch("phien-ban.txt",{cache:"no-store"}).then(function(r){return r.ok?r.text():""}).then(function(v){v=v.trim();if(!/^[0-9a-f]{12}$/.test(v)||v===PB)return;
+  var thu=null;try{thu=sessionStorage.getItem("sotay-pb");sessionStorage.setItem("sotay-pb",v)}catch(e){thu=v}
+  if(!cham&&thu!==v)return doi(v);
+  var k=document.getElementById("cobanmoi");if(!k){k=document.createElement("button");k.id="cobanmoi";k.type="button";k.textContent="🔄 Có bản mới – bấm để cập nhật";k.style.cssText="position:fixed;left:50%;top:calc(64px + env(safe-area-inset-top));transform:translateX(-50%);z-index:99;background:#0f766e;color:#fff;border:0;border-radius:99px;padding:12px 18px;font:inherit;font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.35);white-space:nowrap;cursor:pointer";document.body.appendChild(k)}
+  k.onclick=function(){k.textContent="Đang cập nhật…";doi(v)}}).catch(function(){})}
+hoi();document.addEventListener("visibilitychange",function(){if(!document.hidden)hoi()});addEventListener("pageshow",hoi);addEventListener("online",hoi);
 })();</script>
 </body>
 </html>
