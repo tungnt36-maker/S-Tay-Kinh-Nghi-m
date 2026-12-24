@@ -34,8 +34,15 @@ Mỗi mẹo đi theo một tình huống cụ thể: **bản chất vấn đề*
 
 ## Cách dùng
 
-1. Tải file `index.html` về và mở bằng trình duyệt; hoặc
+1. Tải file `index.html` về và mở bằng trình duyệt (lần đầu cần mạng để tự lấy phần chi tiết, sau đó đọc được khi mất mạng); hoặc
 2. Bật **GitHub Pages** cho repo (Settings → Pages → Deploy from branch → `main` / root) để có link xem trực tiếp.
+
+## Cấu trúc file (để trang mở nhanh)
+
+`index.html` chứa tên, tóm tắt, các bước, nguồn của mọi bài. Phần bảng, sơ đồ, hình (trường thứ 8 của mỗi bài) nằm ở `chi-tiet/<mã>.json`, trong `index.html` chỉ ghi `"@@<mã>/<số>"`; trang tự tải khi bấm vào bài.
+
+- **Thêm/sửa bài như cũ** (ghi HTML thẳng vào `index.html`) vẫn hiện bình thường. Xong thì chạy `python3 nguon-bo-sung/tach_file.py` để trang nhẹ lại.
+- **Trước khi chạy script đọc hoặc sửa hàng loạt phần HTML của bài cũ** (`tien_ich.py`, `so_do_1_phut.py`, `lam_day.py`, `sua_nho.py`, `don_trung_giong.py`) hoặc đóng gói lại bộ cài Windows: chạy `python3 nguon-bo-sung/tach_file.py --gop`, làm xong chạy lại lệnh tách.
 
 ## Cài lên máy tính Windows
 
