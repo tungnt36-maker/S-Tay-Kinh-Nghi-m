@@ -75,6 +75,36 @@ h2 = MO + "".join([
         "<b>Có chữ tín với ngân hàng.</b> Vụ đó HSBC cho ông trả trước 20%, phần còn lại trả chậm. Không có uy tín thì không ai cho điều kiện này.",
         "<b>Luôn nghĩ tới tình huống xấu.</b> Ông kể dành 90% thời gian nghĩ về năm sau, 5 năm sau, 10 năm sau, gồm cả kịch bản tệ nhất.",
         "<b>Đúng nơi, đúng thời.</b> Hồng Kông đất hiếm, dân đông lên, là một trong những đợt tăng giá nhà đất lớn nhất thế giới. Chính ông cũng thừa nhận thời điểm có thể là một yếu tố, dù cho rằng may mắn không đóng vai trò lớn.")),
+    khung(DO, "🎢 Vì sao đu đỉnh thắng 10 lần mà vẫn không giàu", ul(
+        "<b>Lúc thắng thì tiền nhỏ, lúc thua thì tiền lớn.</b> Mới chơi còn sợ nên vào ít. Thắng quen tay, tưởng mình giỏi, mới dám vào lớn, mà lúc đó thường đã gần đỉnh.",
+        "<b>Mua đắt thì không dám đi tiền lớn.</b> Không biết giá trị thật là bao nhiêu, giá giảm chút là hoảng. Ai cố đi lớn thì chỉ cần sai một lần là đứt.",
+        "<b>Vào dễ, ra khó.</b> Khi sập, ai cũng bán, không ai mua. Tiền càng lớn càng kẹt.") +
+        bang(["Ví dụ", "Vốn vào", "Kết quả"], [
+            ["10 lần thắng, mỗi lần 20%", "100 triệu mỗi lần", "Lãi 200 triệu"],
+            ["Lần thứ 11 “tất tay”, lỗ 30%", "1 tỷ", "Lỗ 300 triệu"],
+            ["Cộng lại", "Thắng 10, thua 1", "<b>Âm 100 triệu</b>"]]) +
+        '<div style="margin-top:8px">Đó là khi <b>chưa vay</b>. Thắng 10 trên 11 lần mà vẫn lỗ, vì điều quyết định là <b>thua bao nhiêu tiền</b>, không phải thắng bao nhiêu lần.</div>'),
+    khung(DO, "💣 Thêm đòn bẩy cao: sai một lần là đứt", "Có 100 triệu vốn, giá giảm thì vốn còn lại:" + bang(["", "Giá giảm 20%", "Giá giảm 30%", "Giá giảm 50%"], [
+        ["Không vay", "80 triệu", "70 triệu", "50 triệu, vẫn còn cổ phiếu"],
+        ["Mua gấp 2 vốn", "60 triệu", "40 triệu", "<b>0</b>"],
+        ["Mua gấp 3 vốn", "40 triệu", "10 triệu", "<b>0, còn nợ thêm</b>"],
+        ["Mua gấp 5 vốn", "<b>0</b>", "<b>0, còn nợ thêm</b>", "<b>0, còn nợ thêm</b>"]]) +
+        '<div style="margin-top:8px">Chưa tính lãi vay. Thực tế còn bị bán ép <b>trước khi</b> về 0, nên giá có hồi lại cũng không còn cổ phiếu để hưởng.</div>'),
+    vien("#b5651d", "🌊 Lúc nhà nhà vay để đu đỉnh thì chuyện gì xảy ra", ul(
+        "<b>Sôi động:</b> giá lên, ai cũng khoe lãi. Người ta vay thêm để mua, giá lại lên nữa. Nhìn đâu cũng thấy người giỏi.",
+        "<b>Hết người mua:</b> ai muốn mua đã mua, ai vay được đã vay. Chỉ cần tin xấu nhỏ là giá quay đầu.",
+        "<b>Sập dây chuyền:</b> giá giảm làm người vay nhiều bị bán ép, bán ép làm giá giảm tiếp, kéo người vay ít hơn bị bán ép theo.",
+        "<b>Kết cục:</b> người vay cao gần như mất sạch, cả tiền lãi mấy năm trước. Người không vay thì lỗ nặng nhưng còn cổ phiếu, còn cơ hội.",
+        "<b>Chuyện thật:</b> Mỹ năm 1929, nhiều người chỉ bỏ khoảng 10% vốn, còn lại vay để mua cổ phiếu. Chỉ số Dow Jones sau đó mất 89% tới năm 1932, và phải tới năm 1954 mới về lại đỉnh cũ.")),
+    khung(XANH, "🧘 Hai ông làm việc bình thường trong thời gian bất thường", bang(["Thời điểm", "Đám đông", "Hai ông"], [
+        ["Sôi động", "Vay cao, mua đuổi, sợ lỡ", "Mua ít lại, giữ tiền mặt, chịu bị chê chậm"],
+        ["Hoảng loạn", "Bị bán ép, bán tháo", "Bình tĩnh mua thứ tốt đang rẻ, mua được số lượng lớn"],
+        ["Chán nản, đi ngang", "Bỏ cuộc", "Ngồi yên, nhận cổ tức, tiền thuê"],
+        ["Hồi phục", "Tiếc, rồi lại mua đuổi", "Để lãi kép chạy"]]) +
+        '<div style="margin-top:8px">Mua rẻ, không vay cao, ngồi chờ: việc nào cũng <b>bình thường</b>. Khó là làm được khi cả thị trường đang <b>bất thường</b>, và làm suốt mấy chục năm. Sự kiên nhẫn đó mới là thứ hiếm.<br><b>Đi được tiền lớn</b> cũng nhờ vậy: lúc hoảng loạn hàng nhiều, giá thấp, mình biết giá trị nên mới dám mua lớn mà vẫn ngủ được.</div>'),
+    vien(DO, "🔎 Nói cho công bằng", ul(
+        "Không phải ai lướt sóng cũng cháy. Có người sống được nhờ cắt lỗ nhanh, vốn mỗi lệnh nhỏ, kỷ luật cao. Nhưng đó là một nghề rất khó, đa số người chơi theo đám đông không làm được.",
+        "Đòn bẩy không xấu tuyệt đối. Thứ giết người là vay <b>cao</b>, lãi đắt, ngắn hạn, bị đòi bất cứ lúc nào, lại mua đúng lúc giá đắt.")),
     khung(TIM, "🧩 Phần nào học được, phần nào không", bang(["Yếu tố", "Mình học được?", "Làm thế nào"], [
         ["Mua dưới giá trị", "Được", "Học định giá, ghi sẵn giá muốn mua"],
         ["Không bị ép bán", "Được, ngay hôm nay", "Không vay, có quỹ dự phòng"],
@@ -102,12 +132,13 @@ B2 = ["r_tuduy", "Chu kỳ · Lý Gia Thành và Buffett có quá siêu không? 
       "Hai ông giỏi thật, nhưng không siêu phàm. Buffett thua chỉ số 21 trong 61 năm và có những vụ sai lớn. Thứ làm nên huyền thoại là nhiều lợi thế vừa phải nhân với nhau: mua rẻ hàng tốt, vốn rẻ không bị đòi gấp, kỷ luật, đúng nơi đúng thời, và ở lại cuộc chơi hơn 60 năm không bị loại. Khoảng 95% tài sản của Buffett có được sau tuổi 65.",
       ["Tách ba phần khi học người giỏi: cách làm (học được), điều kiện riêng (không chép), may mắn (không trông vào).",
        "Bắt đầu từ việc dễ nhất: không vay để đầu tư và lập quỹ dự phòng.",
+       "Khi thấy nhà nhà vay tiền để mua và ai cũng khoe lãi: ngừng mua đuổi, giảm nợ, tăng tiền mặt.",
        "Chọn một cách làm mình theo nổi 20 năm, đừng đổi theo người đang lãi nhiều nhất năm nay.",
        "Mỗi năm xem lại: quyết định nào đúng nhờ cách làm, quyết định nào đúng nhờ may.",
        "Nếu không có thời gian học định giá, cân nhắc quỹ chỉ số chi phí thấp. Chính Buffett khuyên phần đông nhà đầu tư như vậy."],
       "Lãi kép cần hai thứ: mức lãi khá và thời gian dài không bị đứt. Đa số chỉ chăm chăm thứ nhất. Hai ông thắng nhờ thứ hai.",
-      "Sai lầm hay gặp: thần tượng hoá rồi chép thương vụ; đổ hết cho may mắn nên không học gì; muốn giàu trong 3 năm bằng cách mà hai ông mất cả đời mới thành.",
-      "Ghi chép riêng – Tư duy Lý Gia Thành & Buffett; Frazzini, Kabiller, Pedersen – Buffett’s Alpha (2018); bảng 1965–2025 trong Thư cổ đông Berkshire Hathaway; Fortune; Entrepreneur dẫn Barron’s (8/2025); Our China Story; Fortune/Bloomberg (2018); Forbes Japan (2017); Daily Mirror – Lý Gia Thành", h2]
+      "Sai lầm hay gặp: thắng vài lần nhỏ rồi vay để tất tay; thần tượng hoá rồi chép thương vụ; đổ hết cho may mắn nên không học gì; muốn giàu trong 3 năm bằng cách mà hai ông mất cả đời mới thành.",
+      "Ghi chép riêng – Tư duy Lý Gia Thành & Buffett; Frazzini, Kabiller, Pedersen – Buffett’s Alpha (2018); bảng 1965–2025 trong Thư cổ đông Berkshire Hathaway; Fortune; Entrepreneur dẫn Barron’s (8/2025); Our China Story; Fortune/Bloomberg (2018); Forbes Japan (2017); Daily Mirror – Lý Gia Thành; Federal Reserve History – Stock Market Crash of 1929", h2]
 
 if __name__ == "__main__":
     s = INDEX.read_text(encoding="utf-8")
