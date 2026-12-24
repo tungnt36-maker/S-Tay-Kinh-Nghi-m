@@ -77,12 +77,19 @@ html = '<div style="display:flex;flex-direction:column;gap:16px;font-size:16.5px
         "<b>Sức mạnh lãi kép:</b> cổ phiếu Berkshire tăng bình quân 19,7% một năm suốt 1965–2025, chỉ số S&amp;P 500 gồm cổ tức là 10,5%. Hơn nhau chưa tới gấp đôi mỗi năm, nhưng sau 61 năm thành khoảng 61.000 lần so với khoảng 460 lần.")),
     khung(TIM, "🔎 Thế nào là rẻ thật? 6 câu hỏi trước khi mua", bang(["Câu hỏi", "Đạt", "Bỏ qua"], [
         ["Vì sao giá giảm?", "Cả thị trường hoảng loạn", "Chính doanh nghiệp hỏng, gian lận"],
-        ["P/B so với chính nó", "Thấp hơn mức trung bình 5–10 năm của chính nó", "Thấp vì tài sản ảo, hàng tồn, nợ khó đòi"],
+        ["P/B so với chính nó", "Thấp hơn mức trung bình 5–10 năm của chính nó (chỉ xem với ngành hợp P/B, bảng dưới)", "Thấp vì tài sản ảo, hàng tồn, nợ khó đòi"],
         ["Tài sản có thật không?", "Tiền, nhà xưởng, đất, sau khi trừ nợ vẫn hơn vốn hoá", "Tài sản chỉ đẹp trên giấy"],
         ["Nợ vay", "Không vay hoặc vay ít, trả lãi thoải mái", "Sống nhờ đảo nợ"],
         ["Ngành 10 năm nữa còn không?", "Người ta vẫn phải dùng: điện, nước, thực phẩm, cảng", "Dễ bị công nghệ khác thay thế"],
         ["Tiền về tay mình", "Có lãi và trả cổ tức tiền mặt nhiều năm", "Lãi trên giấy, không có tiền"]]) +
         '<div style="margin-top:8px"><b>P/B</b> là giá cổ phiếu chia cho giá trị sổ sách mỗi cổ phiếu. Giá 40 đô, sổ sách 50 đô thì P/B = 0,8: trả 40 đồng để có 50 đồng tài sản. Nên xem kèm lợi nhuận, vì P/B thấp mà làm ăn thua lỗ thì vẫn là bẫy.</div>'),
+    khung(LAM, "🏦 Ngành nào dùng P/B, ngành nào không", bang(["Ngành", "Dùng P/B?", "Lưu ý"], [
+        ["Ngân hàng, chứng khoán", "Hợp nhất", "Tài sản chủ yếu là tiền, khoản vay, chứng khoán. Phải trừ nợ xấu chưa lộ"],
+        ["Thép, hoá chất, xi măng", "Hợp", "Lãi thất thường nên P/E dễ lừa, thường thấp ở đỉnh chu kỳ. So P/B với quá khứ của chính nó"],
+        ["Bất động sản, khu công nghiệp", "Dùng được, chưa đủ", "Đất ghi theo giá mua cũ. Nên định giá lại quỹ đất (RNAV)"],
+        ["Bán lẻ, hàng tiêu dùng", "Ít ý nghĩa", "Tiền đến từ thương hiệu, vòng quay hàng. Xem P/E, dòng tiền"],
+        ["Công nghệ", "Gần như không", "Máy móc, công nghệ cũ mất giá nhanh; phần mềm, thương hiệu tự xây phần lớn không nằm trong sổ. Xem tăng trưởng, lợi nhuận, dòng tiền"]]) +
+        '<div style="margin-top:8px">P/B phải đi kèm <b>ROE</b> (lãi trên vốn). Ngân hàng P/B 1,5 mà ROE 20% có thể rẻ hơn ngân hàng P/B 0,8 mà ROE 6%.<br><b>Cách nhớ:</b> tài sản đẻ ra tiền thì xem P/B kèm ROE; thương hiệu, con người, công nghệ đẻ ra tiền thì xem P/E và dòng tiền.</div>'),
     khung(XANH, "❄️ Đời người chỉ cần 5–10 cú như vậy", bang(["Số cú ×2,5 liên tiếp", "Vốn thành", "100 triệu thành"], [
         ["1", "×2,5", "250 triệu"], ["3", "×15,6", "1,56 tỷ"], ["5", "×98", "9,8 tỷ"], ["7", "×610", "61 tỷ"]]) +
         '<div style="margin-top:8px">Đây là phép tính lý tưởng: cú nào cũng thắng và dồn hết vốn. Mỗi cú thường mất 5 năm trở lên, nên 5 cú là khoảng 25 năm. Đời thật sẽ thấp hơn. Bài học nằm ở chỗ khác: đây là phép <b>nhân</b>, chỉ cần một lần nhân với 0 là mất hết các cú trước. Vì vậy <b>không cháy</b> quan trọng hơn thắng to.</div>'),
@@ -97,7 +104,7 @@ html = '<div style="display:flex;flex-direction:column;gap:16px;font-size:16.5px
         "<b>FOMO theo đám đông.</b> Thấy người ta khoe lãi thì mua đuổi, đúng lúc đắt nhất.",
         "<b>Hết tiền đúng lúc cần.</b> Tiền đã nằm hết ở đỉnh thì hàng rẻ mấy cũng chỉ đứng nhìn.")),
     vien(DO, "🔄 Lật lại vấn đề: “không thể thua” là chưa đúng", ul(
-        "<b>Khó thua, không phải không thể thua.</b> Buffett từng mất gần như trắng vụ công ty giày Dexter, và bán lỗ cổ phiếu hàng không năm 2020. Ông thắng vì cú sai không đủ to để giết mình.",
+        "<b>Khó thua, không phải không thể thua.</b> Buffett từng mất gần như trắng vụ công ty giày Dexter, và bán tháo cổ phiếu hàng không giữa dịch năm 2020. Ông thắng vì cú sai không đủ to để giết mình.",
         "<b>Phải chịu được lúc giá xuống.</b> Cổ phiếu Berkshire giảm 48,7% năm 1974 và 31,8% năm 2008.",
         "<b>40 đô vẫn có thể xuống 20 đô.</b> Không ai biết đâu là đáy. Có thứ rơi từ 100 rồi không bao giờ về lại.",
         "<b>Hai ông có dùng tiền người khác.</b> Vụ Hutchison, Lý Gia Thành chỉ trả trước 20%, phần còn lại trả chậm. Buffett đầu tư bằng cả tiền phí bảo hiểm khách đóng trước. Điểm hơn người là nguồn tiền đó rẻ, dài hạn, không ai đòi gấp. Khác hẳn vay ký quỹ.",
