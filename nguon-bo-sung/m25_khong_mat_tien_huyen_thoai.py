@@ -63,7 +63,7 @@ h2 = MO + "".join([
     khung(LAM, "🔬 Mổ xẻ Buffett: 5 thứ cộng lại", ul(
         "<b>Chọn đúng loại hàng.</b> Ba nhà nghiên cứu Frazzini, Kabiller và Pedersen mổ xẻ kết quả Berkshire và kết luận: không phải may, cũng không phải phép màu. Ông mua cổ phiếu rẻ, an toàn, chất lượng cao. Nhóm này vốn đã có xu hướng lãi tốt.",
         "<b>Có đòn bẩy, nhưng là loại hiền.</b> Cũng nghiên cứu đó ước tính ông dùng khoảng 1,7 đồng tài sản trên 1 đồng vốn. Một phần tiền đến từ phí bảo hiểm khách đóng trước, chi phí rất thấp và không ai gọi đòi gấp như vay ký quỹ.",
-        "<b>Bắt đầu sớm, dừng muộn.</b> Mua cổ phiếu đầu tiên năm 11 tuổi, điều hành Berkshire tới 95 tuổi, mất ngày 1/12/2026 ở tuổi 96.",
+        "<b>Bắt đầu sớm, dừng muộn.</b> Mua cổ phiếu đầu tiên năm 11 tuổi, điều hành Berkshire tới 95 tuổi. Hơn 80 năm đầu tư không nghỉ.",
         "<b>Chịu được lúc bị chê.</b> Năm 1999 chỉ số tăng 21%, Berkshire giảm gần 20%, ông vẫn không mua cổ phiếu công nghệ mình không hiểu.",
         "<b>Đúng nơi, đúng thời.</b> Sinh ở Mỹ và đầu tư đúng giai đoạn kinh tế Mỹ lớn mạnh hàng chục năm.")),
     khung(XANH, "⏳ Bí mật lớn nhất là thời gian", "Cùng tay nghề 19,7% một năm, chỉ khác số năm:" + bang(["Số năm", "19,7%/năm (Berkshire)", "10,5%/năm (chỉ số)"], [
@@ -107,7 +107,7 @@ B2 = ["r_tuduy", "Chu kỳ · Lý Gia Thành và Buffett có quá siêu không? 
        "Nếu không có thời gian học định giá, cân nhắc quỹ chỉ số chi phí thấp. Chính Buffett khuyên phần đông nhà đầu tư như vậy."],
       "Lãi kép cần hai thứ: mức lãi khá và thời gian dài không bị đứt. Đa số chỉ chăm chăm thứ nhất. Hai ông thắng nhờ thứ hai.",
       "Sai lầm hay gặp: thần tượng hoá rồi chép thương vụ; đổ hết cho may mắn nên không học gì; muốn giàu trong 3 năm bằng cách mà hai ông mất cả đời mới thành.",
-      "Ghi chép riêng – Tư duy Lý Gia Thành & Buffett; Frazzini, Kabiller, Pedersen – Buffett’s Alpha (2018); bảng 1965–2025 trong Thư cổ đông Berkshire Hathaway; Fortune (12/2026); Entrepreneur dẫn Barron’s (8/2025); Our China Story; Fortune/Bloomberg (2018); Forbes Japan (2017); Daily Mirror – Lý Gia Thành", h2]
+      "Ghi chép riêng – Tư duy Lý Gia Thành & Buffett; Frazzini, Kabiller, Pedersen – Buffett’s Alpha (2018); bảng 1965–2025 trong Thư cổ đông Berkshire Hathaway; Fortune; Entrepreneur dẫn Barron’s (8/2025); Our China Story; Fortune/Bloomberg (2018); Forbes Japan (2017); Daily Mirror – Lý Gia Thành", h2]
 
 if __name__ == "__main__":
     s = INDEX.read_text(encoding="utf-8")
