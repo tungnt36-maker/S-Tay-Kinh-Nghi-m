@@ -92,6 +92,7 @@ Thấy mẹo sai hoặc muốn bổ sung, hãy mở Issue hoặc gửi Pull Requ
 - `m21_ai_video_tiktok.py`: 7 bài '⑪ Làm video TikTok bằng Claude' cuối mục Dùng AI – chọn chủ đề, câu hỏi đầu tiên (form để Claude tự nghĩ, bìa đồng nhất), hỏi lại từng tầng, ảnh thật, lời Vbee – ghép tiếng – hashtag, bộ 9 câu lệnh.
 - `m22_ai_skill_claude.py`: 7 bài '⑫ Skill của Claude' cuối mục Dùng AI – copy đối thủ, ba câu ép lên đẳng cấp (chuyên gia – sửa lỗi – nâng điểm), đội tác nhân, file SKILL.md mẫu, Claude nhận xét cách nghĩ này đúng tới đâu, so sánh – chấm điểm – sửa chỗ thua.
 
+- `sach_tam_ly.py` (nội dung trong `sach_tam_ly_1..3.txt`): 49 bài cuối mục Sách tâm lý, giao tiếp & quyền lực – bài Bản đồ chọn sách và 16 cuốn (mỗi cuốn 1 bài Key, 2 bài đi sâu). Chạy riêng, rồi chạy `tach_file.py --don`.
 - `don_trung_giong.py`: xoá 14 bài thở bụng – giọng nói trùng ý (danh sách và bài thay thế ghi trong file), đánh lại số bài còn lại. Chỉ sửa chùm giọng nói thì chạy `python nguon-bo-sung/don_trung_giong.py --m12` rồi `tien_ich.py`, không cần chạy cả pipeline.
 - Video học bằng hình (`video/`): giọng đọc máy từ bộ dữ liệu VAIS-1000 (CC BY 4.0), phần mềm Piper.
 
