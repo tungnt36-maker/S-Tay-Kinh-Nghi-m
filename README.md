@@ -94,6 +94,7 @@ Thấy mẹo sai hoặc muốn bổ sung, hãy mở Issue hoặc gửi Pull Requ
 
 - `m29_ai_ong_chu_chuyen_gia.py`: bài ghim ĐẦU mục Dùng AI – 'Dùng AI như ông chủ dùng chuyên gia', kèm câu lệnh gộp và câu lệnh chống lòng vòng. Bài nằm cuối mảng T (link cũ không đổi), mảng `GHIM` trong `index.html` đưa nó lên đầu danh sách. Chạy riêng, rồi chạy `tach_file.py --don`.
 - `m30_ai_video_tu_y_tuong.py`: Bài 7 nhóm '⑪ Làm video TikTok bằng Claude' – từ video hay của người khác tới video của mình. Bài nằm cuối mảng T, mảng `XEP` trong `index.html` đưa nó về ngay sau Bài 6. Chạy riêng, rồi chạy `tach_file.py --don`.
+- `m31_ai_lam_app_theo_doi_thu.py`: Bài 13 nhóm '⑩ Tư duy đặt câu hỏi cho AI' – tìm app giỏi nhất, làm tương tự rồi nâng cấp cho hơn (ca thật: app dạy học lớp 3–4). Bài nằm cuối mảng T, mảng `XEP` đưa nó về ngay sau Bài 12. Chạy riêng, rồi chạy `tach_file.py --don`.
 - `sach_tam_ly.py` (nội dung trong `sach_tam_ly_1..3.txt`): 49 bài cuối mục Sách tâm lý, giao tiếp & quyền lực – bài Bản đồ chọn sách và 16 cuốn (mỗi cuốn 1 bài Key, 2 bài đi sâu). Chạy riêng, rồi chạy `tach_file.py --don`.
 - `don_trung_giong.py`: xoá 14 bài thở bụng – giọng nói trùng ý (danh sách và bài thay thế ghi trong file), đánh lại số bài còn lại. Chỉ sửa chùm giọng nói thì chạy `python nguon-bo-sung/don_trung_giong.py --m12` rồi `tien_ich.py`, không cần chạy cả pipeline.
 - Video học bằng hình (`video/`): giọng đọc máy từ bộ dữ liệu VAIS-1000 (CC BY 4.0), phần mềm Piper.
